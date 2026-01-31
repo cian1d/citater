@@ -1,0 +1,2063 @@
+2026-01-18 15:47:17,004 - __main__ - INFO - Загружено цитат: 1544, уникальных имен: 731
+2026-01-18 15:47:17,004 - __main__ - WARNING - Используется токен по умолчанию!
+2026-01-18 15:47:17,714 - __main__ - INFO - Бот запускается...
+2026-01-18 15:47:18,676 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8295546782:AAG2NTcrLOiECR9FV7gxGx28FheFNNkvnkU/getMe "HTTP/1.1 200 OK"
+2026-01-18 15:47:18,777 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8295546782:AAG2NTcrLOiECR9FV7gxGx28FheFNNkvnkU/deleteWebhook "HTTP/1.1 200 OK"
+2026-01-18 15:47:18,783 - telegram.ext.Application - INFO - Application started
+2026-01-18 15:47:29,176 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8295546782:AAG2NTcrLOiECR9FV7gxGx28FheFNNkvnkU/getUpdates "HTTP/1.1 200 OK"
+2026-01-18 15:47:36,343 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8295546782:AAG2NTcrLOiECR9FV7gxGx28FheFNNkvnkU/getUpdates "HTTP/1.1 200 OK"
+2026-01-18 15:47:37,091 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8295546782:AAG2NTcrLOiECR9FV7gxGx28FheFNNkvnkU/sendMessage "HTTP/1.1 200 OK"
+2026-01-18 15:47:46,489 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8295546782:AAG2NTcrLOiECR9FV7gxGx28FheFNNkvnkU/getUpdates "HTTP/1.1 200 OK"
+2026-01-18 15:47:56,593 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8295546782:AAG2NTcrLOiECR9FV7gxGx28FheFNNkvnkU/getUpdates "HTTP/1.1 200 OK"
+2026-01-18 15:48:06,694 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8295546782:AAG2NTcrLOiECR9FV7gxGx28FheFNNkvnkU/getUpdates "HTTP/1.1 200 OK"
+2026-01-18 15:48:17,444 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8295546782:AAG2NTcrLOiECR9FV7gxGx28FheFNNkvnkU/getUpdates "HTTP/1.1 200 OK"
+2026-01-18 15:48:27,547 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8295546782:AAG2NTcrLOiECR9FV7gxGx28FheFNNkvnkU/getUpdates "HTTP/1.1 200 OK"
+2026-01-18 15:48:37,650 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8295546782:AAG2NTcrLOiECR9FV7gxGx28FheFNNkvnkU/getUpdates "HTTP/1.1 200 OK"
+2026-01-18 15:48:47,777 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8295546782:AAG2NTcrLOiECR9FV7gxGx28FheFNNkvnkU/getUpdates "HTTP/1.1 200 OK"
+2026-01-18 15:48:57,879 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8295546782:AAG2NTcrLOiECR9FV7gxGx28FheFNNkvnkU/getUpdates "HTTP/1.1 200 OK"
+2026-01-18 15:49:08,005 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8295546782:AAG2NTcrLOiECR9FV7gxGx28FheFNNkvnkU/getUpdates "HTTP/1.1 200 OK"
+2026-01-18 15:49:18,104 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8295546782:AAG2NTcrLOiECR9FV7gxGx28FheFNNkvnkU/getUpdates "HTTP/1.1 200 OK"
+2026-01-18 15:49:21,117 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8295546782:AAG2NTcrLOiECR9FV7gxGx28FheFNNkvnkU/getUpdates "HTTP/1.1 200 OK"
+2026-01-18 15:49:21,687 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8295546782:AAG2NTcrLOiECR9FV7gxGx28FheFNNkvnkU/sendMessage "HTTP/1.1 200 OK"
+2026-01-18 15:49:31,220 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8295546782:AAG2NTcrLOiECR9FV7gxGx28FheFNNkvnkU/getUpdates "HTTP/1.1 200 OK"
+2026-01-18 15:49:41,321 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8295546782:AAG2NTcrLOiECR9FV7gxGx28FheFNNkvnkU/getUpdates "HTTP/1.1 200 OK"
+2026-01-18 15:49:51,445 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8295546782:AAG2NTcrLOiECR9FV7gxGx28FheFNNkvnkU/getUpdates "HTTP/1.1 200 OK"
+2026-01-18 15:50:01,571 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8295546782:AAG2NTcrLOiECR9FV7gxGx28FheFNNkvnkU/getUpdates "HTTP/1.1 200 OK"
+2026-01-18 15:50:11,672 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8295546782:AAG2NTcrLOiECR9FV7gxGx28FheFNNkvnkU/getUpdates "HTTP/1.1 200 OK"
+2026-01-18 15:50:21,772 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8295546782:AAG2NTcrLOiECR9FV7gxGx28FheFNNkvnkU/getUpdates "HTTP/1.1 200 OK"
+2026-01-18 15:50:31,874 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8295546782:AAG2NTcrLOiECR9FV7gxGx28FheFNNkvnkU/getUpdates "HTTP/1.1 200 OK"
+2026-01-18 15:50:42,008 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8295546782:AAG2NTcrLOiECR9FV7gxGx28FheFNNkvnkU/getUpdates "HTTP/1.1 200 OK"
+2026-01-18 15:50:52,143 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8295546782:AAG2NTcrLOiECR9FV7gxGx28FheFNNkvnkU/getUpdates "HTTP/1.1 200 OK"
+2026-01-18 15:51:02,275 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8295546782:AAG2NTcrLOiECR9FV7gxGx28FheFNNkvnkU/getUpdates "HTTP/1.1 200 OK"
+2026-01-18 15:51:12,374 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8295546782:AAG2NTcrLOiECR9FV7gxGx28FheFNNkvnkU/getUpdates "HTTP/1.1 200 OK"
+2026-01-18 15:51:22,474 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8295546782:AAG2NTcrLOiECR9FV7gxGx28FheFNNkvnkU/getUpdates "HTTP/1.1 200 OK"
+2026-01-18 15:51:32,574 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8295546782:AAG2NTcrLOiECR9FV7gxGx28FheFNNkvnkU/getUpdates "HTTP/1.1 200 OK"
+2026-01-18 15:51:42,672 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8295546782:AAG2NTcrLOiECR9FV7gxGx28FheFNNkvnkU/getUpdates "HTTP/1.1 200 OK"
+2026-01-18 15:51:52,773 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8295546782:AAG2NTcrLOiECR9FV7gxGx28FheFNNkvnkU/getUpdates "HTTP/1.1 200 OK"
+2026-01-18 15:52:02,873 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8295546782:AAG2NTcrLOiECR9FV7gxGx28FheFNNkvnkU/getUpdates "HTTP/1.1 200 OK"
+2026-01-18 15:52:12,974 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8295546782:AAG2NTcrLOiECR9FV7gxGx28FheFNNkvnkU/getUpdates "HTTP/1.1 200 OK"
+2026-01-18 15:52:23,083 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8295546782:AAG2NTcrLOiECR9FV7gxGx28FheFNNkvnkU/getUpdates "HTTP/1.1 200 OK"
+2026-01-18 15:52:33,217 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8295546782:AAG2NTcrLOiECR9FV7gxGx28FheFNNkvnkU/getUpdates "HTTP/1.1 200 OK"
+2026-01-18 15:52:43,347 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8295546782:AAG2NTcrLOiECR9FV7gxGx28FheFNNkvnkU/getUpdates "HTTP/1.1 200 OK"
+2026-01-18 15:52:53,459 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8295546782:AAG2NTcrLOiECR9FV7gxGx28FheFNNkvnkU/getUpdates "HTTP/1.1 200 OK"
+2026-01-18 15:53:03,564 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8295546782:AAG2NTcrLOiECR9FV7gxGx28FheFNNkvnkU/getUpdates "HTTP/1.1 200 OK"
+2026-01-18 15:53:13,668 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8295546782:AAG2NTcrLOiECR9FV7gxGx28FheFNNkvnkU/getUpdates "HTTP/1.1 200 OK"
+2026-01-18 15:53:23,768 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8295546782:AAG2NTcrLOiECR9FV7gxGx28FheFNNkvnkU/getUpdates "HTTP/1.1 200 OK"
+2026-01-18 15:53:33,877 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8295546782:AAG2NTcrLOiECR9FV7gxGx28FheFNNkvnkU/getUpdates "HTTP/1.1 200 OK"
+2026-01-18 15:53:44,005 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8295546782:AAG2NTcrLOiECR9FV7gxGx28FheFNNkvnkU/getUpdates "HTTP/1.1 200 OK"
+2026-01-18 15:53:54,103 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8295546782:AAG2NTcrLOiECR9FV7gxGx28FheFNNkvnkU/getUpdates "HTTP/1.1 200 OK"
+2026-01-18 15:54:04,203 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8295546782:AAG2NTcrLOiECR9FV7gxGx28FheFNNkvnkU/getUpdates "HTTP/1.1 200 OK"
+2026-01-18 15:54:14,306 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8295546782:AAG2NTcrLOiECR9FV7gxGx28FheFNNkvnkU/getUpdates "HTTP/1.1 200 OK"
+2026-01-18 15:54:24,406 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8295546782:AAG2NTcrLOiECR9FV7gxGx28FheFNNkvnkU/getUpdates "HTTP/1.1 200 OK"
+2026-01-18 15:54:34,535 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8295546782:AAG2NTcrLOiECR9FV7gxGx28FheFNNkvnkU/getUpdates "HTTP/1.1 200 OK"
+2026-01-18 15:54:44,666 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8295546782:AAG2NTcrLOiECR9FV7gxGx28FheFNNkvnkU/getUpdates "HTTP/1.1 200 OK"
+2026-01-18 15:54:54,796 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8295546782:AAG2NTcrLOiECR9FV7gxGx28FheFNNkvnkU/getUpdates "HTTP/1.1 200 OK"
+2026-01-18 15:55:04,384 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8295546782:AAG2NTcrLOiECR9FV7gxGx28FheFNNkvnkU/getUpdates "HTTP/1.1 200 OK"
+2026-01-18 15:55:04,940 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8295546782:AAG2NTcrLOiECR9FV7gxGx28FheFNNkvnkU/sendMessage "HTTP/1.1 200 OK"
+2026-01-18 15:55:14,486 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8295546782:AAG2NTcrLOiECR9FV7gxGx28FheFNNkvnkU/getUpdates "HTTP/1.1 200 OK"
+2026-01-18 15:55:19,664 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8295546782:AAG2NTcrLOiECR9FV7gxGx28FheFNNkvnkU/getUpdates "HTTP/1.1 200 OK"
+2026-01-18 15:55:20,239 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8295546782:AAG2NTcrLOiECR9FV7gxGx28FheFNNkvnkU/answerCallbackQuery "HTTP/1.1 200 OK"
+2026-01-18 15:55:20,504 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8295546782:AAG2NTcrLOiECR9FV7gxGx28FheFNNkvnkU/sendMessage "HTTP/1.1 200 OK"
+2026-01-18 15:55:25,197 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8295546782:AAG2NTcrLOiECR9FV7gxGx28FheFNNkvnkU/getUpdates "HTTP/1.1 200 OK"
+2026-01-18 15:55:25,369 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8295546782:AAG2NTcrLOiECR9FV7gxGx28FheFNNkvnkU/answerCallbackQuery "HTTP/1.1 200 OK"
+2026-01-18 15:55:25,515 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8295546782:AAG2NTcrLOiECR9FV7gxGx28FheFNNkvnkU/sendMessage "HTTP/1.1 200 OK"
+2026-01-18 15:55:27,240 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8295546782:AAG2NTcrLOiECR9FV7gxGx28FheFNNkvnkU/getUpdates "HTTP/1.1 200 OK"
+2026-01-18 15:55:27,382 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8295546782:AAG2NTcrLOiECR9FV7gxGx28FheFNNkvnkU/answerCallbackQuery "HTTP/1.1 200 OK"
+2026-01-18 15:55:27,562 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8295546782:AAG2NTcrLOiECR9FV7gxGx28FheFNNkvnkU/sendMessage "HTTP/1.1 200 OK"
+2026-01-18 15:55:37,369 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8295546782:AAG2NTcrLOiECR9FV7gxGx28FheFNNkvnkU/getUpdates "HTTP/1.1 200 OK"
+2026-01-18 15:55:42,676 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8295546782:AAG2NTcrLOiECR9FV7gxGx28FheFNNkvnkU/getUpdates "HTTP/1.1 200 OK"
+2026-01-18 15:55:43,304 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8295546782:AAG2NTcrLOiECR9FV7gxGx28FheFNNkvnkU/answerCallbackQuery "HTTP/1.1 200 OK"
+2026-01-18 15:55:43,696 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8295546782:AAG2NTcrLOiECR9FV7gxGx28FheFNNkvnkU/sendMessage "HTTP/1.1 200 OK"
+2026-01-18 15:55:45,467 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8295546782:AAG2NTcrLOiECR9FV7gxGx28FheFNNkvnkU/getUpdates "HTTP/1.1 200 OK"
+2026-01-18 15:55:45,578 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8295546782:AAG2NTcrLOiECR9FV7gxGx28FheFNNkvnkU/answerCallbackQuery "HTTP/1.1 200 OK"
+2026-01-18 15:55:45,739 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8295546782:AAG2NTcrLOiECR9FV7gxGx28FheFNNkvnkU/sendMessage "HTTP/1.1 200 OK"
+2026-01-18 15:55:50,157 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8295546782:AAG2NTcrLOiECR9FV7gxGx28FheFNNkvnkU/getUpdates "HTTP/1.1 200 OK"
+2026-01-18 15:55:50,270 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8295546782:AAG2NTcrLOiECR9FV7gxGx28FheFNNkvnkU/answerCallbackQuery "HTTP/1.1 200 OK"
+2026-01-18 15:55:50,468 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8295546782:AAG2NTcrLOiECR9FV7gxGx28FheFNNkvnkU/sendMessage "HTTP/1.1 200 OK"
+2026-01-18 15:55:52,803 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8295546782:AAG2NTcrLOiECR9FV7gxGx28FheFNNkvnkU/getUpdates "HTTP/1.1 200 OK"
+2026-01-18 15:55:52,914 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8295546782:AAG2NTcrLOiECR9FV7gxGx28FheFNNkvnkU/answerCallbackQuery "HTTP/1.1 200 OK"
+2026-01-18 15:55:53,073 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8295546782:AAG2NTcrLOiECR9FV7gxGx28FheFNNkvnkU/sendMessage "HTTP/1.1 400 Bad Request"
+2026-01-18 15:55:53,074 - __main__ - ERROR - Ошибка: Button_data_invalid
+Traceback (most recent call last):
+  File "C:\Users\glebe\PycharmProjects\bot\.venv\Lib\site-packages\telegram\ext\_application.py", line 1315, in process_update
+    await coroutine
+  File "C:\Users\glebe\PycharmProjects\bot\.venv\Lib\site-packages\telegram\ext\_handlers\basehandler.py", line 159, in handle_update
+    return await self.callback(update, context)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\glebe\PycharmProjects\bot\bot.py", line 203, in button_callback
+    await quiz(update, context)
+  File "C:\Users\glebe\PycharmProjects\bot\bot.py", line 167, in quiz
+    await message.reply_text(
+    ...<2 lines>...
+    )
+  File "C:\Users\glebe\PycharmProjects\bot\.venv\Lib\site-packages\telegram\_message.py", line 2060, in reply_text
+    return await self.get_bot().send_message(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<21 lines>...
+    )
+    ^
+  File "C:\Users\glebe\PycharmProjects\bot\.venv\Lib\site-packages\telegram\ext\_extbot.py", line 3107, in send_message
+    return await super().send_message(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<23 lines>...
+    )
+    ^
+  File "C:\Users\glebe\PycharmProjects\bot\.venv\Lib\site-packages\telegram\_bot.py", line 1118, in send_message
+    return await self._send_message(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<21 lines>...
+    )
+    ^
+  File "C:\Users\glebe\PycharmProjects\bot\.venv\Lib\site-packages\telegram\ext\_extbot.py", line 634, in _send_message
+    result = await super()._send_message(
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<23 lines>...
+    )
+    ^
+  File "C:\Users\glebe\PycharmProjects\bot\.venv\Lib\site-packages\telegram\_bot.py", line 819, in _send_message
+    result = await self._post(
+             ^^^^^^^^^^^^^^^^^
+    ...<7 lines>...
+    )
+    ^
+  File "C:\Users\glebe\PycharmProjects\bot\.venv\Lib\site-packages\telegram\_bot.py", line 703, in _post
+    return await self._do_post(
+           ^^^^^^^^^^^^^^^^^^^^
+    ...<6 lines>...
+    )
+    ^
+  File "C:\Users\glebe\PycharmProjects\bot\.venv\Lib\site-packages\telegram\ext\_extbot.py", line 372, in _do_post
+    return await super()._do_post(
+           ^^^^^^^^^^^^^^^^^^^^^^^
+    ...<6 lines>...
+    )
+    ^
+  File "C:\Users\glebe\PycharmProjects\bot\.venv\Lib\site-packages\telegram\_bot.py", line 732, in _do_post
+    result = await request.post(
+             ^^^^^^^^^^^^^^^^^^^
+    ...<6 lines>...
+    )
+    ^
+  File "C:\Users\glebe\PycharmProjects\bot\.venv\Lib\site-packages\telegram\request\_baserequest.py", line 198, in post
+    result = await self._request_wrapper(
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<7 lines>...
+    )
+    ^
+  File "C:\Users\glebe\PycharmProjects\bot\.venv\Lib\site-packages\telegram\request\_baserequest.py", line 375, in _request_wrapper
+    raise exception
+telegram.error.BadRequest: Button_data_invalid
+2026-01-18 15:55:55,425 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8295546782:AAG2NTcrLOiECR9FV7gxGx28FheFNNkvnkU/getUpdates "HTTP/1.1 200 OK"
+2026-01-18 15:55:55,551 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8295546782:AAG2NTcrLOiECR9FV7gxGx28FheFNNkvnkU/answerCallbackQuery "HTTP/1.1 200 OK"
+2026-01-18 15:55:55,695 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8295546782:AAG2NTcrLOiECR9FV7gxGx28FheFNNkvnkU/sendMessage "HTTP/1.1 400 Bad Request"
+2026-01-18 15:55:55,697 - __main__ - ERROR - Ошибка: Button_data_invalid
+Traceback (most recent call last):
+  File "C:\Users\glebe\PycharmProjects\bot\.venv\Lib\site-packages\telegram\ext\_application.py", line 1315, in process_update
+    await coroutine
+  File "C:\Users\glebe\PycharmProjects\bot\.venv\Lib\site-packages\telegram\ext\_handlers\basehandler.py", line 159, in handle_update
+    return await self.callback(update, context)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\glebe\PycharmProjects\bot\bot.py", line 203, in button_callback
+    await quiz(update, context)
+  File "C:\Users\glebe\PycharmProjects\bot\bot.py", line 167, in quiz
+    await message.reply_text(
+    ...<2 lines>...
+    )
+  File "C:\Users\glebe\PycharmProjects\bot\.venv\Lib\site-packages\telegram\_message.py", line 2060, in reply_text
+    return await self.get_bot().send_message(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<21 lines>...
+    )
+    ^
+  File "C:\Users\glebe\PycharmProjects\bot\.venv\Lib\site-packages\telegram\ext\_extbot.py", line 3107, in send_message
+    return await super().send_message(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<23 lines>...
+    )
+    ^
+  File "C:\Users\glebe\PycharmProjects\bot\.venv\Lib\site-packages\telegram\_bot.py", line 1118, in send_message
+    return await self._send_message(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<21 lines>...
+    )
+    ^
+  File "C:\Users\glebe\PycharmProjects\bot\.venv\Lib\site-packages\telegram\ext\_extbot.py", line 634, in _send_message
+    result = await super()._send_message(
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<23 lines>...
+    )
+    ^
+  File "C:\Users\glebe\PycharmProjects\bot\.venv\Lib\site-packages\telegram\_bot.py", line 819, in _send_message
+    result = await self._post(
+             ^^^^^^^^^^^^^^^^^
+    ...<7 lines>...
+    )
+    ^
+  File "C:\Users\glebe\PycharmProjects\bot\.venv\Lib\site-packages\telegram\_bot.py", line 703, in _post
+    return await self._do_post(
+           ^^^^^^^^^^^^^^^^^^^^
+    ...<6 lines>...
+    )
+    ^
+  File "C:\Users\glebe\PycharmProjects\bot\.venv\Lib\site-packages\telegram\ext\_extbot.py", line 372, in _do_post
+    return await super()._do_post(
+           ^^^^^^^^^^^^^^^^^^^^^^^
+    ...<6 lines>...
+    )
+    ^
+  File "C:\Users\glebe\PycharmProjects\bot\.venv\Lib\site-packages\telegram\_bot.py", line 732, in _do_post
+    result = await request.post(
+             ^^^^^^^^^^^^^^^^^^^
+    ...<6 lines>...
+    )
+    ^
+  File "C:\Users\glebe\PycharmProjects\bot\.venv\Lib\site-packages\telegram\request\_baserequest.py", line 198, in post
+    result = await self._request_wrapper(
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<7 lines>...
+    )
+    ^
+  File "C:\Users\glebe\PycharmProjects\bot\.venv\Lib\site-packages\telegram\request\_baserequest.py", line 375, in _request_wrapper
+    raise exception
+telegram.error.BadRequest: Button_data_invalid
+2026-01-18 15:55:57,339 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8295546782:AAG2NTcrLOiECR9FV7gxGx28FheFNNkvnkU/getUpdates "HTTP/1.1 200 OK"
+2026-01-18 15:55:57,475 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8295546782:AAG2NTcrLOiECR9FV7gxGx28FheFNNkvnkU/answerCallbackQuery "HTTP/1.1 200 OK"
+2026-01-18 15:55:57,632 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8295546782:AAG2NTcrLOiECR9FV7gxGx28FheFNNkvnkU/sendMessage "HTTP/1.1 200 OK"
+2026-01-18 15:56:01,447 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8295546782:AAG2NTcrLOiECR9FV7gxGx28FheFNNkvnkU/getUpdates "HTTP/1.1 200 OK"
+2026-01-18 15:56:01,565 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8295546782:AAG2NTcrLOiECR9FV7gxGx28FheFNNkvnkU/answerCallbackQuery "HTTP/1.1 200 OK"
+2026-01-18 15:56:01,689 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8295546782:AAG2NTcrLOiECR9FV7gxGx28FheFNNkvnkU/sendMessage "HTTP/1.1 200 OK"
+2026-01-18 15:56:02,833 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8295546782:AAG2NTcrLOiECR9FV7gxGx28FheFNNkvnkU/getUpdates "HTTP/1.1 200 OK"
+2026-01-18 15:56:02,945 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8295546782:AAG2NTcrLOiECR9FV7gxGx28FheFNNkvnkU/answerCallbackQuery "HTTP/1.1 200 OK"
+2026-01-18 15:56:03,174 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8295546782:AAG2NTcrLOiECR9FV7gxGx28FheFNNkvnkU/sendMessage "HTTP/1.1 200 OK"
+2026-01-18 15:56:12,963 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8295546782:AAG2NTcrLOiECR9FV7gxGx28FheFNNkvnkU/getUpdates "HTTP/1.1 200 OK"
+2026-01-18 15:56:13,269 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8295546782:AAG2NTcrLOiECR9FV7gxGx28FheFNNkvnkU/getUpdates "HTTP/1.1 200 OK"
+2026-01-18 15:56:13,764 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8295546782:AAG2NTcrLOiECR9FV7gxGx28FheFNNkvnkU/answerCallbackQuery "HTTP/1.1 200 OK"
+2026-01-18 15:56:13,895 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8295546782:AAG2NTcrLOiECR9FV7gxGx28FheFNNkvnkU/sendMessage "HTTP/1.1 200 OK"
+2026-01-18 15:56:14,921 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8295546782:AAG2NTcrLOiECR9FV7gxGx28FheFNNkvnkU/getUpdates "HTTP/1.1 200 OK"
+2026-01-18 15:56:15,101 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8295546782:AAG2NTcrLOiECR9FV7gxGx28FheFNNkvnkU/answerCallbackQuery "HTTP/1.1 200 OK"
+2026-01-18 15:56:15,221 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8295546782:AAG2NTcrLOiECR9FV7gxGx28FheFNNkvnkU/sendMessage "HTTP/1.1 400 Bad Request"
+2026-01-18 15:56:15,223 - __main__ - ERROR - Ошибка: Button_data_invalid
+Traceback (most recent call last):
+  File "C:\Users\glebe\PycharmProjects\bot\.venv\Lib\site-packages\telegram\ext\_application.py", line 1315, in process_update
+    await coroutine
+  File "C:\Users\glebe\PycharmProjects\bot\.venv\Lib\site-packages\telegram\ext\_handlers\basehandler.py", line 159, in handle_update
+    return await self.callback(update, context)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\glebe\PycharmProjects\bot\bot.py", line 203, in button_callback
+    await quiz(update, context)
+  File "C:\Users\glebe\PycharmProjects\bot\bot.py", line 167, in quiz
+    await message.reply_text(
+    ...<2 lines>...
+    )
+  File "C:\Users\glebe\PycharmProjects\bot\.venv\Lib\site-packages\telegram\_message.py", line 2060, in reply_text
+    return await self.get_bot().send_message(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<21 lines>...
+    )
+    ^
+  File "C:\Users\glebe\PycharmProjects\bot\.venv\Lib\site-packages\telegram\ext\_extbot.py", line 3107, in send_message
+    return await super().send_message(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<23 lines>...
+    )
+    ^
+  File "C:\Users\glebe\PycharmProjects\bot\.venv\Lib\site-packages\telegram\_bot.py", line 1118, in send_message
+    return await self._send_message(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<21 lines>...
+    )
+    ^
+  File "C:\Users\glebe\PycharmProjects\bot\.venv\Lib\site-packages\telegram\ext\_extbot.py", line 634, in _send_message
+    result = await super()._send_message(
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<23 lines>...
+    )
+    ^
+  File "C:\Users\glebe\PycharmProjects\bot\.venv\Lib\site-packages\telegram\_bot.py", line 819, in _send_message
+    result = await self._post(
+             ^^^^^^^^^^^^^^^^^
+    ...<7 lines>...
+    )
+    ^
+  File "C:\Users\glebe\PycharmProjects\bot\.venv\Lib\site-packages\telegram\_bot.py", line 703, in _post
+    return await self._do_post(
+           ^^^^^^^^^^^^^^^^^^^^
+    ...<6 lines>...
+    )
+    ^
+  File "C:\Users\glebe\PycharmProjects\bot\.venv\Lib\site-packages\telegram\ext\_extbot.py", line 372, in _do_post
+    return await super()._do_post(
+           ^^^^^^^^^^^^^^^^^^^^^^^
+    ...<6 lines>...
+    )
+    ^
+  File "C:\Users\glebe\PycharmProjects\bot\.venv\Lib\site-packages\telegram\_bot.py", line 732, in _do_post
+    result = await request.post(
+             ^^^^^^^^^^^^^^^^^^^
+    ...<6 lines>...
+    )
+    ^
+  File "C:\Users\glebe\PycharmProjects\bot\.venv\Lib\site-packages\telegram\request\_baserequest.py", line 198, in post
+    result = await self._request_wrapper(
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<7 lines>...
+    )
+    ^
+  File "C:\Users\glebe\PycharmProjects\bot\.venv\Lib\site-packages\telegram\request\_baserequest.py", line 375, in _request_wrapper
+    raise exception
+telegram.error.BadRequest: Button_data_invalid
+2026-01-18 15:56:19,129 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8295546782:AAG2NTcrLOiECR9FV7gxGx28FheFNNkvnkU/getUpdates "HTTP/1.1 200 OK"
+2026-01-18 15:56:19,370 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8295546782:AAG2NTcrLOiECR9FV7gxGx28FheFNNkvnkU/answerCallbackQuery "HTTP/1.1 200 OK"
+2026-01-18 15:56:19,628 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8295546782:AAG2NTcrLOiECR9FV7gxGx28FheFNNkvnkU/sendMessage "HTTP/1.1 200 OK"
+2026-01-18 15:56:27,019 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8295546782:AAG2NTcrLOiECR9FV7gxGx28FheFNNkvnkU/getUpdates "HTTP/1.1 200 OK"
+2026-01-18 15:56:27,563 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8295546782:AAG2NTcrLOiECR9FV7gxGx28FheFNNkvnkU/answerCallbackQuery "HTTP/1.1 200 OK"
+2026-01-18 15:56:27,696 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8295546782:AAG2NTcrLOiECR9FV7gxGx28FheFNNkvnkU/sendMessage "HTTP/1.1 200 OK"
+2026-01-18 15:56:28,791 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8295546782:AAG2NTcrLOiECR9FV7gxGx28FheFNNkvnkU/getUpdates "HTTP/1.1 200 OK"
+2026-01-18 15:56:28,902 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8295546782:AAG2NTcrLOiECR9FV7gxGx28FheFNNkvnkU/answerCallbackQuery "HTTP/1.1 200 OK"
+2026-01-18 15:56:29,110 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8295546782:AAG2NTcrLOiECR9FV7gxGx28FheFNNkvnkU/sendMessage "HTTP/1.1 200 OK"
+2026-01-18 15:56:35,252 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8295546782:AAG2NTcrLOiECR9FV7gxGx28FheFNNkvnkU/getUpdates "HTTP/1.1 200 OK"
+2026-01-18 15:56:35,748 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8295546782:AAG2NTcrLOiECR9FV7gxGx28FheFNNkvnkU/answerCallbackQuery "HTTP/1.1 200 OK"
+2026-01-18 15:56:35,883 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8295546782:AAG2NTcrLOiECR9FV7gxGx28FheFNNkvnkU/sendMessage "HTTP/1.1 200 OK"
+2026-01-18 15:56:36,668 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8295546782:AAG2NTcrLOiECR9FV7gxGx28FheFNNkvnkU/getUpdates "HTTP/1.1 200 OK"
+2026-01-18 15:56:36,778 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8295546782:AAG2NTcrLOiECR9FV7gxGx28FheFNNkvnkU/answerCallbackQuery "HTTP/1.1 200 OK"
+2026-01-18 15:56:36,988 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8295546782:AAG2NTcrLOiECR9FV7gxGx28FheFNNkvnkU/sendMessage "HTTP/1.1 200 OK"
+2026-01-18 15:56:41,336 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8295546782:AAG2NTcrLOiECR9FV7gxGx28FheFNNkvnkU/getUpdates "HTTP/1.1 200 OK"
+2026-01-18 15:56:41,519 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8295546782:AAG2NTcrLOiECR9FV7gxGx28FheFNNkvnkU/answerCallbackQuery "HTTP/1.1 200 OK"
+2026-01-18 15:56:41,642 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8295546782:AAG2NTcrLOiECR9FV7gxGx28FheFNNkvnkU/sendMessage "HTTP/1.1 200 OK"
+2026-01-18 15:56:42,936 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8295546782:AAG2NTcrLOiECR9FV7gxGx28FheFNNkvnkU/getUpdates "HTTP/1.1 200 OK"
+2026-01-18 15:56:43,125 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8295546782:AAG2NTcrLOiECR9FV7gxGx28FheFNNkvnkU/answerCallbackQuery "HTTP/1.1 200 OK"
+2026-01-18 15:56:43,261 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8295546782:AAG2NTcrLOiECR9FV7gxGx28FheFNNkvnkU/sendMessage "HTTP/1.1 200 OK"
+2026-01-18 15:56:47,917 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8295546782:AAG2NTcrLOiECR9FV7gxGx28FheFNNkvnkU/getUpdates "HTTP/1.1 200 OK"
+2026-01-18 15:56:48,115 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8295546782:AAG2NTcrLOiECR9FV7gxGx28FheFNNkvnkU/answerCallbackQuery "HTTP/1.1 200 OK"
+2026-01-18 15:56:48,323 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8295546782:AAG2NTcrLOiECR9FV7gxGx28FheFNNkvnkU/sendMessage "HTTP/1.1 200 OK"
+2026-01-18 15:56:49,161 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8295546782:AAG2NTcrLOiECR9FV7gxGx28FheFNNkvnkU/getUpdates "HTTP/1.1 200 OK"
+2026-01-18 15:56:49,345 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8295546782:AAG2NTcrLOiECR9FV7gxGx28FheFNNkvnkU/answerCallbackQuery "HTTP/1.1 200 OK"
+2026-01-18 15:56:49,488 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8295546782:AAG2NTcrLOiECR9FV7gxGx28FheFNNkvnkU/sendMessage "HTTP/1.1 400 Bad Request"
+2026-01-18 15:56:49,489 - __main__ - ERROR - Ошибка: Button_data_invalid
+Traceback (most recent call last):
+  File "C:\Users\glebe\PycharmProjects\bot\.venv\Lib\site-packages\telegram\ext\_application.py", line 1315, in process_update
+    await coroutine
+  File "C:\Users\glebe\PycharmProjects\bot\.venv\Lib\site-packages\telegram\ext\_handlers\basehandler.py", line 159, in handle_update
+    return await self.callback(update, context)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\glebe\PycharmProjects\bot\bot.py", line 203, in button_callback
+    await quiz(update, context)
+  File "C:\Users\glebe\PycharmProjects\bot\bot.py", line 167, in quiz
+    await message.reply_text(
+    ...<2 lines>...
+    )
+  File "C:\Users\glebe\PycharmProjects\bot\.venv\Lib\site-packages\telegram\_message.py", line 2060, in reply_text
+    return await self.get_bot().send_message(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<21 lines>...
+    )
+    ^
+  File "C:\Users\glebe\PycharmProjects\bot\.venv\Lib\site-packages\telegram\ext\_extbot.py", line 3107, in send_message
+    return await super().send_message(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<23 lines>...
+    )
+    ^
+  File "C:\Users\glebe\PycharmProjects\bot\.venv\Lib\site-packages\telegram\_bot.py", line 1118, in send_message
+    return await self._send_message(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<21 lines>...
+    )
+    ^
+  File "C:\Users\glebe\PycharmProjects\bot\.venv\Lib\site-packages\telegram\ext\_extbot.py", line 634, in _send_message
+    result = await super()._send_message(
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<23 lines>...
+    )
+    ^
+  File "C:\Users\glebe\PycharmProjects\bot\.venv\Lib\site-packages\telegram\_bot.py", line 819, in _send_message
+    result = await self._post(
+             ^^^^^^^^^^^^^^^^^
+    ...<7 lines>...
+    )
+    ^
+  File "C:\Users\glebe\PycharmProjects\bot\.venv\Lib\site-packages\telegram\_bot.py", line 703, in _post
+    return await self._do_post(
+           ^^^^^^^^^^^^^^^^^^^^
+    ...<6 lines>...
+    )
+    ^
+  File "C:\Users\glebe\PycharmProjects\bot\.venv\Lib\site-packages\telegram\ext\_extbot.py", line 372, in _do_post
+    return await super()._do_post(
+           ^^^^^^^^^^^^^^^^^^^^^^^
+    ...<6 lines>...
+    )
+    ^
+  File "C:\Users\glebe\PycharmProjects\bot\.venv\Lib\site-packages\telegram\_bot.py", line 732, in _do_post
+    result = await request.post(
+             ^^^^^^^^^^^^^^^^^^^
+    ...<6 lines>...
+    )
+    ^
+  File "C:\Users\glebe\PycharmProjects\bot\.venv\Lib\site-packages\telegram\request\_baserequest.py", line 198, in post
+    result = await self._request_wrapper(
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<7 lines>...
+    )
+    ^
+  File "C:\Users\glebe\PycharmProjects\bot\.venv\Lib\site-packages\telegram\request\_baserequest.py", line 375, in _request_wrapper
+    raise exception
+telegram.error.BadRequest: Button_data_invalid
+2026-01-18 15:56:52,035 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8295546782:AAG2NTcrLOiECR9FV7gxGx28FheFNNkvnkU/getUpdates "HTTP/1.1 200 OK"
+2026-01-18 15:56:52,243 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8295546782:AAG2NTcrLOiECR9FV7gxGx28FheFNNkvnkU/answerCallbackQuery "HTTP/1.1 200 OK"
+2026-01-18 15:56:52,445 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8295546782:AAG2NTcrLOiECR9FV7gxGx28FheFNNkvnkU/sendMessage "HTTP/1.1 200 OK"
+2026-01-18 15:56:58,106 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8295546782:AAG2NTcrLOiECR9FV7gxGx28FheFNNkvnkU/getUpdates "HTTP/1.1 200 OK"
+2026-01-18 15:56:58,599 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8295546782:AAG2NTcrLOiECR9FV7gxGx28FheFNNkvnkU/answerCallbackQuery "HTTP/1.1 200 OK"
+2026-01-18 15:56:58,807 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8295546782:AAG2NTcrLOiECR9FV7gxGx28FheFNNkvnkU/sendMessage "HTTP/1.1 200 OK"
+2026-01-18 15:56:59,770 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8295546782:AAG2NTcrLOiECR9FV7gxGx28FheFNNkvnkU/getUpdates "HTTP/1.1 200 OK"
+2026-01-18 15:56:59,953 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8295546782:AAG2NTcrLOiECR9FV7gxGx28FheFNNkvnkU/answerCallbackQuery "HTTP/1.1 200 OK"
+2026-01-18 15:57:00,113 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8295546782:AAG2NTcrLOiECR9FV7gxGx28FheFNNkvnkU/sendMessage "HTTP/1.1 200 OK"
+2026-01-18 15:57:06,769 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8295546782:AAG2NTcrLOiECR9FV7gxGx28FheFNNkvnkU/getUpdates "HTTP/1.1 200 OK"
+2026-01-18 15:57:06,874 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8295546782:AAG2NTcrLOiECR9FV7gxGx28FheFNNkvnkU/getUpdates "HTTP/1.1 200 OK"
+2026-01-18 15:57:07,352 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8295546782:AAG2NTcrLOiECR9FV7gxGx28FheFNNkvnkU/answerCallbackQuery "HTTP/1.1 200 OK"
+2026-01-18 15:57:07,626 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8295546782:AAG2NTcrLOiECR9FV7gxGx28FheFNNkvnkU/sendMessage "HTTP/1.1 200 OK"
+2026-01-18 15:57:07,874 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8295546782:AAG2NTcrLOiECR9FV7gxGx28FheFNNkvnkU/answerCallbackQuery "HTTP/1.1 200 OK"
+2026-01-18 15:57:08,056 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8295546782:AAG2NTcrLOiECR9FV7gxGx28FheFNNkvnkU/sendMessage "HTTP/1.1 200 OK"
+2026-01-18 15:57:09,861 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8295546782:AAG2NTcrLOiECR9FV7gxGx28FheFNNkvnkU/getUpdates "HTTP/1.1 200 OK"
+2026-01-18 15:57:10,017 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8295546782:AAG2NTcrLOiECR9FV7gxGx28FheFNNkvnkU/answerCallbackQuery "HTTP/1.1 200 OK"
+2026-01-18 15:57:10,172 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8295546782:AAG2NTcrLOiECR9FV7gxGx28FheFNNkvnkU/sendMessage "HTTP/1.1 400 Bad Request"
+2026-01-18 15:57:10,173 - __main__ - ERROR - Ошибка: Button_data_invalid
+Traceback (most recent call last):
+  File "C:\Users\glebe\PycharmProjects\bot\.venv\Lib\site-packages\telegram\ext\_application.py", line 1315, in process_update
+    await coroutine
+  File "C:\Users\glebe\PycharmProjects\bot\.venv\Lib\site-packages\telegram\ext\_handlers\basehandler.py", line 159, in handle_update
+    return await self.callback(update, context)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\glebe\PycharmProjects\bot\bot.py", line 203, in button_callback
+    await quiz(update, context)
+  File "C:\Users\glebe\PycharmProjects\bot\bot.py", line 167, in quiz
+    await message.reply_text(
+    ...<2 lines>...
+    )
+  File "C:\Users\glebe\PycharmProjects\bot\.venv\Lib\site-packages\telegram\_message.py", line 2060, in reply_text
+    return await self.get_bot().send_message(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<21 lines>...
+    )
+    ^
+  File "C:\Users\glebe\PycharmProjects\bot\.venv\Lib\site-packages\telegram\ext\_extbot.py", line 3107, in send_message
+    return await super().send_message(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<23 lines>...
+    )
+    ^
+  File "C:\Users\glebe\PycharmProjects\bot\.venv\Lib\site-packages\telegram\_bot.py", line 1118, in send_message
+    return await self._send_message(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<21 lines>...
+    )
+    ^
+  File "C:\Users\glebe\PycharmProjects\bot\.venv\Lib\site-packages\telegram\ext\_extbot.py", line 634, in _send_message
+    result = await super()._send_message(
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<23 lines>...
+    )
+    ^
+  File "C:\Users\glebe\PycharmProjects\bot\.venv\Lib\site-packages\telegram\_bot.py", line 819, in _send_message
+    result = await self._post(
+             ^^^^^^^^^^^^^^^^^
+    ...<7 lines>...
+    )
+    ^
+  File "C:\Users\glebe\PycharmProjects\bot\.venv\Lib\site-packages\telegram\_bot.py", line 703, in _post
+    return await self._do_post(
+           ^^^^^^^^^^^^^^^^^^^^
+    ...<6 lines>...
+    )
+    ^
+  File "C:\Users\glebe\PycharmProjects\bot\.venv\Lib\site-packages\telegram\ext\_extbot.py", line 372, in _do_post
+    return await super()._do_post(
+           ^^^^^^^^^^^^^^^^^^^^^^^
+    ...<6 lines>...
+    )
+    ^
+  File "C:\Users\glebe\PycharmProjects\bot\.venv\Lib\site-packages\telegram\_bot.py", line 732, in _do_post
+    result = await request.post(
+             ^^^^^^^^^^^^^^^^^^^
+    ...<6 lines>...
+    )
+    ^
+  File "C:\Users\glebe\PycharmProjects\bot\.venv\Lib\site-packages\telegram\request\_baserequest.py", line 198, in post
+    result = await self._request_wrapper(
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<7 lines>...
+    )
+    ^
+  File "C:\Users\glebe\PycharmProjects\bot\.venv\Lib\site-packages\telegram\request\_baserequest.py", line 375, in _request_wrapper
+    raise exception
+telegram.error.BadRequest: Button_data_invalid
+2026-01-18 15:57:12,526 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8295546782:AAG2NTcrLOiECR9FV7gxGx28FheFNNkvnkU/getUpdates "HTTP/1.1 200 OK"
+2026-01-18 15:57:12,638 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8295546782:AAG2NTcrLOiECR9FV7gxGx28FheFNNkvnkU/answerCallbackQuery "HTTP/1.1 200 OK"
+2026-01-18 15:57:12,776 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8295546782:AAG2NTcrLOiECR9FV7gxGx28FheFNNkvnkU/sendMessage "HTTP/1.1 400 Bad Request"
+2026-01-18 15:57:12,777 - __main__ - ERROR - Ошибка: Button_data_invalid
+Traceback (most recent call last):
+  File "C:\Users\glebe\PycharmProjects\bot\.venv\Lib\site-packages\telegram\ext\_application.py", line 1315, in process_update
+    await coroutine
+  File "C:\Users\glebe\PycharmProjects\bot\.venv\Lib\site-packages\telegram\ext\_handlers\basehandler.py", line 159, in handle_update
+    return await self.callback(update, context)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\glebe\PycharmProjects\bot\bot.py", line 203, in button_callback
+    await quiz(update, context)
+  File "C:\Users\glebe\PycharmProjects\bot\bot.py", line 167, in quiz
+    await message.reply_text(
+    ...<2 lines>...
+    )
+  File "C:\Users\glebe\PycharmProjects\bot\.venv\Lib\site-packages\telegram\_message.py", line 2060, in reply_text
+    return await self.get_bot().send_message(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<21 lines>...
+    )
+    ^
+  File "C:\Users\glebe\PycharmProjects\bot\.venv\Lib\site-packages\telegram\ext\_extbot.py", line 3107, in send_message
+    return await super().send_message(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<23 lines>...
+    )
+    ^
+  File "C:\Users\glebe\PycharmProjects\bot\.venv\Lib\site-packages\telegram\_bot.py", line 1118, in send_message
+    return await self._send_message(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<21 lines>...
+    )
+    ^
+  File "C:\Users\glebe\PycharmProjects\bot\.venv\Lib\site-packages\telegram\ext\_extbot.py", line 634, in _send_message
+    result = await super()._send_message(
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<23 lines>...
+    )
+    ^
+  File "C:\Users\glebe\PycharmProjects\bot\.venv\Lib\site-packages\telegram\_bot.py", line 819, in _send_message
+    result = await self._post(
+             ^^^^^^^^^^^^^^^^^
+    ...<7 lines>...
+    )
+    ^
+  File "C:\Users\glebe\PycharmProjects\bot\.venv\Lib\site-packages\telegram\_bot.py", line 703, in _post
+    return await self._do_post(
+           ^^^^^^^^^^^^^^^^^^^^
+    ...<6 lines>...
+    )
+    ^
+  File "C:\Users\glebe\PycharmProjects\bot\.venv\Lib\site-packages\telegram\ext\_extbot.py", line 372, in _do_post
+    return await super()._do_post(
+           ^^^^^^^^^^^^^^^^^^^^^^^
+    ...<6 lines>...
+    )
+    ^
+  File "C:\Users\glebe\PycharmProjects\bot\.venv\Lib\site-packages\telegram\_bot.py", line 732, in _do_post
+    result = await request.post(
+             ^^^^^^^^^^^^^^^^^^^
+    ...<6 lines>...
+    )
+    ^
+  File "C:\Users\glebe\PycharmProjects\bot\.venv\Lib\site-packages\telegram\request\_baserequest.py", line 198, in post
+    result = await self._request_wrapper(
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<7 lines>...
+    )
+    ^
+  File "C:\Users\glebe\PycharmProjects\bot\.venv\Lib\site-packages\telegram\request\_baserequest.py", line 375, in _request_wrapper
+    raise exception
+telegram.error.BadRequest: Button_data_invalid
+2026-01-18 15:57:13,682 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8295546782:AAG2NTcrLOiECR9FV7gxGx28FheFNNkvnkU/getUpdates "HTTP/1.1 200 OK"
+2026-01-18 15:57:13,860 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8295546782:AAG2NTcrLOiECR9FV7gxGx28FheFNNkvnkU/answerCallbackQuery "HTTP/1.1 200 OK"
+2026-01-18 15:57:14,023 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8295546782:AAG2NTcrLOiECR9FV7gxGx28FheFNNkvnkU/sendMessage "HTTP/1.1 200 OK"
+2026-01-18 15:57:19,180 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8295546782:AAG2NTcrLOiECR9FV7gxGx28FheFNNkvnkU/getUpdates "HTTP/1.1 200 OK"
+2026-01-18 15:57:19,664 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8295546782:AAG2NTcrLOiECR9FV7gxGx28FheFNNkvnkU/answerCallbackQuery "HTTP/1.1 200 OK"
+2026-01-18 15:57:19,805 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8295546782:AAG2NTcrLOiECR9FV7gxGx28FheFNNkvnkU/sendMessage "HTTP/1.1 200 OK"
+2026-01-18 15:57:29,286 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8295546782:AAG2NTcrLOiECR9FV7gxGx28FheFNNkvnkU/getUpdates "HTTP/1.1 200 OK"
+2026-01-18 15:57:36,223 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8295546782:AAG2NTcrLOiECR9FV7gxGx28FheFNNkvnkU/getUpdates "HTTP/1.1 200 OK"
+2026-01-18 15:57:36,794 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8295546782:AAG2NTcrLOiECR9FV7gxGx28FheFNNkvnkU/answerCallbackQuery "HTTP/1.1 200 OK"
+2026-01-18 15:57:36,957 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8295546782:AAG2NTcrLOiECR9FV7gxGx28FheFNNkvnkU/sendMessage "HTTP/1.1 200 OK"
+2026-01-18 15:57:46,354 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8295546782:AAG2NTcrLOiECR9FV7gxGx28FheFNNkvnkU/getUpdates "HTTP/1.1 200 OK"
+2026-01-18 15:57:53,475 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8295546782:AAG2NTcrLOiECR9FV7gxGx28FheFNNkvnkU/getUpdates "HTTP/1.1 200 OK"
+2026-01-18 15:57:53,961 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8295546782:AAG2NTcrLOiECR9FV7gxGx28FheFNNkvnkU/answerCallbackQuery "HTTP/1.1 200 OK"
+2026-01-18 15:57:54,088 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8295546782:AAG2NTcrLOiECR9FV7gxGx28FheFNNkvnkU/sendMessage "HTTP/1.1 200 OK"
+2026-01-18 15:57:56,005 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8295546782:AAG2NTcrLOiECR9FV7gxGx28FheFNNkvnkU/getUpdates "HTTP/1.1 200 OK"
+2026-01-18 15:57:56,236 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8295546782:AAG2NTcrLOiECR9FV7gxGx28FheFNNkvnkU/answerCallbackQuery "HTTP/1.1 200 OK"
+2026-01-18 15:57:56,384 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8295546782:AAG2NTcrLOiECR9FV7gxGx28FheFNNkvnkU/sendMessage "HTTP/1.1 400 Bad Request"
+2026-01-18 15:57:56,386 - __main__ - ERROR - Ошибка: Button_data_invalid
+Traceback (most recent call last):
+  File "C:\Users\glebe\PycharmProjects\bot\.venv\Lib\site-packages\telegram\ext\_application.py", line 1315, in process_update
+    await coroutine
+  File "C:\Users\glebe\PycharmProjects\bot\.venv\Lib\site-packages\telegram\ext\_handlers\basehandler.py", line 159, in handle_update
+    return await self.callback(update, context)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\glebe\PycharmProjects\bot\bot.py", line 203, in button_callback
+    await quiz(update, context)
+  File "C:\Users\glebe\PycharmProjects\bot\bot.py", line 167, in quiz
+    await message.reply_text(
+    ...<2 lines>...
+    )
+  File "C:\Users\glebe\PycharmProjects\bot\.venv\Lib\site-packages\telegram\_message.py", line 2060, in reply_text
+    return await self.get_bot().send_message(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<21 lines>...
+    )
+    ^
+  File "C:\Users\glebe\PycharmProjects\bot\.venv\Lib\site-packages\telegram\ext\_extbot.py", line 3107, in send_message
+    return await super().send_message(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<23 lines>...
+    )
+    ^
+  File "C:\Users\glebe\PycharmProjects\bot\.venv\Lib\site-packages\telegram\_bot.py", line 1118, in send_message
+    return await self._send_message(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<21 lines>...
+    )
+    ^
+  File "C:\Users\glebe\PycharmProjects\bot\.venv\Lib\site-packages\telegram\ext\_extbot.py", line 634, in _send_message
+    result = await super()._send_message(
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<23 lines>...
+    )
+    ^
+  File "C:\Users\glebe\PycharmProjects\bot\.venv\Lib\site-packages\telegram\_bot.py", line 819, in _send_message
+    result = await self._post(
+             ^^^^^^^^^^^^^^^^^
+    ...<7 lines>...
+    )
+    ^
+  File "C:\Users\glebe\PycharmProjects\bot\.venv\Lib\site-packages\telegram\_bot.py", line 703, in _post
+    return await self._do_post(
+           ^^^^^^^^^^^^^^^^^^^^
+    ...<6 lines>...
+    )
+    ^
+  File "C:\Users\glebe\PycharmProjects\bot\.venv\Lib\site-packages\telegram\ext\_extbot.py", line 372, in _do_post
+    return await super()._do_post(
+           ^^^^^^^^^^^^^^^^^^^^^^^
+    ...<6 lines>...
+    )
+    ^
+  File "C:\Users\glebe\PycharmProjects\bot\.venv\Lib\site-packages\telegram\_bot.py", line 732, in _do_post
+    result = await request.post(
+             ^^^^^^^^^^^^^^^^^^^
+    ...<6 lines>...
+    )
+    ^
+  File "C:\Users\glebe\PycharmProjects\bot\.venv\Lib\site-packages\telegram\request\_baserequest.py", line 198, in post
+    result = await self._request_wrapper(
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<7 lines>...
+    )
+    ^
+  File "C:\Users\glebe\PycharmProjects\bot\.venv\Lib\site-packages\telegram\request\_baserequest.py", line 375, in _request_wrapper
+    raise exception
+telegram.error.BadRequest: Button_data_invalid
+2026-01-18 15:58:06,109 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8295546782:AAG2NTcrLOiECR9FV7gxGx28FheFNNkvnkU/getUpdates "HTTP/1.1 200 OK"
+2026-01-18 15:58:13,991 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8295546782:AAG2NTcrLOiECR9FV7gxGx28FheFNNkvnkU/getUpdates "HTTP/1.1 200 OK"
+2026-01-18 15:58:14,481 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8295546782:AAG2NTcrLOiECR9FV7gxGx28FheFNNkvnkU/answerCallbackQuery "HTTP/1.1 200 OK"
+2026-01-18 15:58:14,726 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8295546782:AAG2NTcrLOiECR9FV7gxGx28FheFNNkvnkU/sendMessage "HTTP/1.1 200 OK"
+2026-01-18 15:58:24,096 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8295546782:AAG2NTcrLOiECR9FV7gxGx28FheFNNkvnkU/getUpdates "HTTP/1.1 200 OK"
+2026-01-18 15:58:34,199 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8295546782:AAG2NTcrLOiECR9FV7gxGx28FheFNNkvnkU/getUpdates "HTTP/1.1 200 OK"
+2026-01-18 15:58:44,300 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8295546782:AAG2NTcrLOiECR9FV7gxGx28FheFNNkvnkU/getUpdates "HTTP/1.1 200 OK"
+2026-01-18 15:58:54,402 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8295546782:AAG2NTcrLOiECR9FV7gxGx28FheFNNkvnkU/getUpdates "HTTP/1.1 200 OK"
+2026-01-18 15:59:04,503 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8295546782:AAG2NTcrLOiECR9FV7gxGx28FheFNNkvnkU/getUpdates "HTTP/1.1 200 OK"
+2026-01-18 15:59:11,087 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8295546782:AAG2NTcrLOiECR9FV7gxGx28FheFNNkvnkU/getUpdates "HTTP/1.1 200 OK"
+2026-01-18 15:59:11,707 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8295546782:AAG2NTcrLOiECR9FV7gxGx28FheFNNkvnkU/answerCallbackQuery "HTTP/1.1 200 OK"
+2026-01-18 15:59:11,848 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8295546782:AAG2NTcrLOiECR9FV7gxGx28FheFNNkvnkU/sendMessage "HTTP/1.1 200 OK"
+2026-01-18 15:59:13,884 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8295546782:AAG2NTcrLOiECR9FV7gxGx28FheFNNkvnkU/getUpdates "HTTP/1.1 200 OK"
+2026-01-18 15:59:14,020 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8295546782:AAG2NTcrLOiECR9FV7gxGx28FheFNNkvnkU/answerCallbackQuery "HTTP/1.1 200 OK"
+2026-01-18 15:59:14,263 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8295546782:AAG2NTcrLOiECR9FV7gxGx28FheFNNkvnkU/sendMessage "HTTP/1.1 200 OK"
+2026-01-18 15:59:18,006 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8295546782:AAG2NTcrLOiECR9FV7gxGx28FheFNNkvnkU/getUpdates "HTTP/1.1 200 OK"
+2026-01-18 15:59:18,126 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8295546782:AAG2NTcrLOiECR9FV7gxGx28FheFNNkvnkU/answerCallbackQuery "HTTP/1.1 200 OK"
+2026-01-18 15:59:18,270 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8295546782:AAG2NTcrLOiECR9FV7gxGx28FheFNNkvnkU/sendMessage "HTTP/1.1 200 OK"
+2026-01-18 15:59:19,714 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8295546782:AAG2NTcrLOiECR9FV7gxGx28FheFNNkvnkU/getUpdates "HTTP/1.1 200 OK"
+2026-01-18 15:59:19,834 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8295546782:AAG2NTcrLOiECR9FV7gxGx28FheFNNkvnkU/answerCallbackQuery "HTTP/1.1 200 OK"
+2026-01-18 15:59:20,056 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8295546782:AAG2NTcrLOiECR9FV7gxGx28FheFNNkvnkU/sendMessage "HTTP/1.1 200 OK"
+2026-01-18 15:59:23,056 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8295546782:AAG2NTcrLOiECR9FV7gxGx28FheFNNkvnkU/getUpdates "HTTP/1.1 200 OK"
+2026-01-18 15:59:23,258 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8295546782:AAG2NTcrLOiECR9FV7gxGx28FheFNNkvnkU/answerCallbackQuery "HTTP/1.1 200 OK"
+2026-01-18 15:59:23,477 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8295546782:AAG2NTcrLOiECR9FV7gxGx28FheFNNkvnkU/sendMessage "HTTP/1.1 200 OK"
+2026-01-18 15:59:24,708 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8295546782:AAG2NTcrLOiECR9FV7gxGx28FheFNNkvnkU/getUpdates "HTTP/1.1 200 OK"
+2026-01-18 15:59:24,829 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8295546782:AAG2NTcrLOiECR9FV7gxGx28FheFNNkvnkU/answerCallbackQuery "HTTP/1.1 200 OK"
+2026-01-18 15:59:25,006 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8295546782:AAG2NTcrLOiECR9FV7gxGx28FheFNNkvnkU/sendMessage "HTTP/1.1 200 OK"
+2026-01-18 15:59:31,824 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8295546782:AAG2NTcrLOiECR9FV7gxGx28FheFNNkvnkU/getUpdates "HTTP/1.1 200 OK"
+2026-01-18 15:59:32,359 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8295546782:AAG2NTcrLOiECR9FV7gxGx28FheFNNkvnkU/answerCallbackQuery "HTTP/1.1 200 OK"
+2026-01-18 15:59:32,547 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8295546782:AAG2NTcrLOiECR9FV7gxGx28FheFNNkvnkU/sendMessage "HTTP/1.1 200 OK"
+2026-01-18 15:59:34,119 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8295546782:AAG2NTcrLOiECR9FV7gxGx28FheFNNkvnkU/getUpdates "HTTP/1.1 200 OK"
+2026-01-18 15:59:34,271 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8295546782:AAG2NTcrLOiECR9FV7gxGx28FheFNNkvnkU/answerCallbackQuery "HTTP/1.1 200 OK"
+2026-01-18 15:59:34,476 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8295546782:AAG2NTcrLOiECR9FV7gxGx28FheFNNkvnkU/sendMessage "HTTP/1.1 400 Bad Request"
+2026-01-18 15:59:34,477 - __main__ - ERROR - Ошибка: Button_data_invalid
+Traceback (most recent call last):
+  File "C:\Users\glebe\PycharmProjects\bot\.venv\Lib\site-packages\telegram\ext\_application.py", line 1315, in process_update
+    await coroutine
+  File "C:\Users\glebe\PycharmProjects\bot\.venv\Lib\site-packages\telegram\ext\_handlers\basehandler.py", line 159, in handle_update
+    return await self.callback(update, context)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\glebe\PycharmProjects\bot\bot.py", line 203, in button_callback
+    await quiz(update, context)
+  File "C:\Users\glebe\PycharmProjects\bot\bot.py", line 167, in quiz
+    await message.reply_text(
+    ...<2 lines>...
+    )
+  File "C:\Users\glebe\PycharmProjects\bot\.venv\Lib\site-packages\telegram\_message.py", line 2060, in reply_text
+    return await self.get_bot().send_message(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<21 lines>...
+    )
+    ^
+  File "C:\Users\glebe\PycharmProjects\bot\.venv\Lib\site-packages\telegram\ext\_extbot.py", line 3107, in send_message
+    return await super().send_message(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<23 lines>...
+    )
+    ^
+  File "C:\Users\glebe\PycharmProjects\bot\.venv\Lib\site-packages\telegram\_bot.py", line 1118, in send_message
+    return await self._send_message(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<21 lines>...
+    )
+    ^
+  File "C:\Users\glebe\PycharmProjects\bot\.venv\Lib\site-packages\telegram\ext\_extbot.py", line 634, in _send_message
+    result = await super()._send_message(
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<23 lines>...
+    )
+    ^
+  File "C:\Users\glebe\PycharmProjects\bot\.venv\Lib\site-packages\telegram\_bot.py", line 819, in _send_message
+    result = await self._post(
+             ^^^^^^^^^^^^^^^^^
+    ...<7 lines>...
+    )
+    ^
+  File "C:\Users\glebe\PycharmProjects\bot\.venv\Lib\site-packages\telegram\_bot.py", line 703, in _post
+    return await self._do_post(
+           ^^^^^^^^^^^^^^^^^^^^
+    ...<6 lines>...
+    )
+    ^
+  File "C:\Users\glebe\PycharmProjects\bot\.venv\Lib\site-packages\telegram\ext\_extbot.py", line 372, in _do_post
+    return await super()._do_post(
+           ^^^^^^^^^^^^^^^^^^^^^^^
+    ...<6 lines>...
+    )
+    ^
+  File "C:\Users\glebe\PycharmProjects\bot\.venv\Lib\site-packages\telegram\_bot.py", line 732, in _do_post
+    result = await request.post(
+             ^^^^^^^^^^^^^^^^^^^
+    ...<6 lines>...
+    )
+    ^
+  File "C:\Users\glebe\PycharmProjects\bot\.venv\Lib\site-packages\telegram\request\_baserequest.py", line 198, in post
+    result = await self._request_wrapper(
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<7 lines>...
+    )
+    ^
+  File "C:\Users\glebe\PycharmProjects\bot\.venv\Lib\site-packages\telegram\request\_baserequest.py", line 375, in _request_wrapper
+    raise exception
+telegram.error.BadRequest: Button_data_invalid
+2026-01-18 15:59:37,105 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8295546782:AAG2NTcrLOiECR9FV7gxGx28FheFNNkvnkU/getUpdates "HTTP/1.1 200 OK"
+2026-01-18 15:59:37,383 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8295546782:AAG2NTcrLOiECR9FV7gxGx28FheFNNkvnkU/answerCallbackQuery "HTTP/1.1 200 OK"
+2026-01-18 15:59:37,547 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8295546782:AAG2NTcrLOiECR9FV7gxGx28FheFNNkvnkU/sendMessage "HTTP/1.1 400 Bad Request"
+2026-01-18 15:59:37,549 - __main__ - ERROR - Ошибка: Button_data_invalid
+Traceback (most recent call last):
+  File "C:\Users\glebe\PycharmProjects\bot\.venv\Lib\site-packages\telegram\ext\_application.py", line 1315, in process_update
+    await coroutine
+  File "C:\Users\glebe\PycharmProjects\bot\.venv\Lib\site-packages\telegram\ext\_handlers\basehandler.py", line 159, in handle_update
+    return await self.callback(update, context)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\glebe\PycharmProjects\bot\bot.py", line 203, in button_callback
+    await quiz(update, context)
+  File "C:\Users\glebe\PycharmProjects\bot\bot.py", line 167, in quiz
+    await message.reply_text(
+    ...<2 lines>...
+    )
+  File "C:\Users\glebe\PycharmProjects\bot\.venv\Lib\site-packages\telegram\_message.py", line 2060, in reply_text
+    return await self.get_bot().send_message(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<21 lines>...
+    )
+    ^
+  File "C:\Users\glebe\PycharmProjects\bot\.venv\Lib\site-packages\telegram\ext\_extbot.py", line 3107, in send_message
+    return await super().send_message(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<23 lines>...
+    )
+    ^
+  File "C:\Users\glebe\PycharmProjects\bot\.venv\Lib\site-packages\telegram\_bot.py", line 1118, in send_message
+    return await self._send_message(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<21 lines>...
+    )
+    ^
+  File "C:\Users\glebe\PycharmProjects\bot\.venv\Lib\site-packages\telegram\ext\_extbot.py", line 634, in _send_message
+    result = await super()._send_message(
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<23 lines>...
+    )
+    ^
+  File "C:\Users\glebe\PycharmProjects\bot\.venv\Lib\site-packages\telegram\_bot.py", line 819, in _send_message
+    result = await self._post(
+             ^^^^^^^^^^^^^^^^^
+    ...<7 lines>...
+    )
+    ^
+  File "C:\Users\glebe\PycharmProjects\bot\.venv\Lib\site-packages\telegram\_bot.py", line 703, in _post
+    return await self._do_post(
+           ^^^^^^^^^^^^^^^^^^^^
+    ...<6 lines>...
+    )
+    ^
+  File "C:\Users\glebe\PycharmProjects\bot\.venv\Lib\site-packages\telegram\ext\_extbot.py", line 372, in _do_post
+    return await super()._do_post(
+           ^^^^^^^^^^^^^^^^^^^^^^^
+    ...<6 lines>...
+    )
+    ^
+  File "C:\Users\glebe\PycharmProjects\bot\.venv\Lib\site-packages\telegram\_bot.py", line 732, in _do_post
+    result = await request.post(
+             ^^^^^^^^^^^^^^^^^^^
+    ...<6 lines>...
+    )
+    ^
+  File "C:\Users\glebe\PycharmProjects\bot\.venv\Lib\site-packages\telegram\request\_baserequest.py", line 198, in post
+    result = await self._request_wrapper(
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<7 lines>...
+    )
+    ^
+  File "C:\Users\glebe\PycharmProjects\bot\.venv\Lib\site-packages\telegram\request\_baserequest.py", line 375, in _request_wrapper
+    raise exception
+telegram.error.BadRequest: Button_data_invalid
+2026-01-18 15:59:38,410 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8295546782:AAG2NTcrLOiECR9FV7gxGx28FheFNNkvnkU/getUpdates "HTTP/1.1 200 OK"
+2026-01-18 15:59:38,540 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8295546782:AAG2NTcrLOiECR9FV7gxGx28FheFNNkvnkU/answerCallbackQuery "HTTP/1.1 200 OK"
+2026-01-18 15:59:38,703 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8295546782:AAG2NTcrLOiECR9FV7gxGx28FheFNNkvnkU/sendMessage "HTTP/1.1 400 Bad Request"
+2026-01-18 15:59:38,704 - __main__ - ERROR - Ошибка: Button_data_invalid
+Traceback (most recent call last):
+  File "C:\Users\glebe\PycharmProjects\bot\.venv\Lib\site-packages\telegram\ext\_application.py", line 1315, in process_update
+    await coroutine
+  File "C:\Users\glebe\PycharmProjects\bot\.venv\Lib\site-packages\telegram\ext\_handlers\basehandler.py", line 159, in handle_update
+    return await self.callback(update, context)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\glebe\PycharmProjects\bot\bot.py", line 203, in button_callback
+    await quiz(update, context)
+  File "C:\Users\glebe\PycharmProjects\bot\bot.py", line 167, in quiz
+    await message.reply_text(
+    ...<2 lines>...
+    )
+  File "C:\Users\glebe\PycharmProjects\bot\.venv\Lib\site-packages\telegram\_message.py", line 2060, in reply_text
+    return await self.get_bot().send_message(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<21 lines>...
+    )
+    ^
+  File "C:\Users\glebe\PycharmProjects\bot\.venv\Lib\site-packages\telegram\ext\_extbot.py", line 3107, in send_message
+    return await super().send_message(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<23 lines>...
+    )
+    ^
+  File "C:\Users\glebe\PycharmProjects\bot\.venv\Lib\site-packages\telegram\_bot.py", line 1118, in send_message
+    return await self._send_message(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<21 lines>...
+    )
+    ^
+  File "C:\Users\glebe\PycharmProjects\bot\.venv\Lib\site-packages\telegram\ext\_extbot.py", line 634, in _send_message
+    result = await super()._send_message(
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<23 lines>...
+    )
+    ^
+  File "C:\Users\glebe\PycharmProjects\bot\.venv\Lib\site-packages\telegram\_bot.py", line 819, in _send_message
+    result = await self._post(
+             ^^^^^^^^^^^^^^^^^
+    ...<7 lines>...
+    )
+    ^
+  File "C:\Users\glebe\PycharmProjects\bot\.venv\Lib\site-packages\telegram\_bot.py", line 703, in _post
+    return await self._do_post(
+           ^^^^^^^^^^^^^^^^^^^^
+    ...<6 lines>...
+    )
+    ^
+  File "C:\Users\glebe\PycharmProjects\bot\.venv\Lib\site-packages\telegram\ext\_extbot.py", line 372, in _do_post
+    return await super()._do_post(
+           ^^^^^^^^^^^^^^^^^^^^^^^
+    ...<6 lines>...
+    )
+    ^
+  File "C:\Users\glebe\PycharmProjects\bot\.venv\Lib\site-packages\telegram\_bot.py", line 732, in _do_post
+    result = await request.post(
+             ^^^^^^^^^^^^^^^^^^^
+    ...<6 lines>...
+    )
+    ^
+  File "C:\Users\glebe\PycharmProjects\bot\.venv\Lib\site-packages\telegram\request\_baserequest.py", line 198, in post
+    result = await self._request_wrapper(
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<7 lines>...
+    )
+    ^
+  File "C:\Users\glebe\PycharmProjects\bot\.venv\Lib\site-packages\telegram\request\_baserequest.py", line 375, in _request_wrapper
+    raise exception
+telegram.error.BadRequest: Button_data_invalid
+2026-01-18 15:59:39,654 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8295546782:AAG2NTcrLOiECR9FV7gxGx28FheFNNkvnkU/getUpdates "HTTP/1.1 200 OK"
+2026-01-18 15:59:39,782 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8295546782:AAG2NTcrLOiECR9FV7gxGx28FheFNNkvnkU/answerCallbackQuery "HTTP/1.1 200 OK"
+2026-01-18 15:59:40,001 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8295546782:AAG2NTcrLOiECR9FV7gxGx28FheFNNkvnkU/sendMessage "HTTP/1.1 200 OK"
+2026-01-18 15:59:46,877 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8295546782:AAG2NTcrLOiECR9FV7gxGx28FheFNNkvnkU/getUpdates "HTTP/1.1 200 OK"
+2026-01-18 15:59:47,436 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8295546782:AAG2NTcrLOiECR9FV7gxGx28FheFNNkvnkU/answerCallbackQuery "HTTP/1.1 200 OK"
+2026-01-18 15:59:47,562 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8295546782:AAG2NTcrLOiECR9FV7gxGx28FheFNNkvnkU/sendMessage "HTTP/1.1 200 OK"
+2026-01-18 15:59:48,550 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8295546782:AAG2NTcrLOiECR9FV7gxGx28FheFNNkvnkU/getUpdates "HTTP/1.1 200 OK"
+2026-01-18 15:59:48,673 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8295546782:AAG2NTcrLOiECR9FV7gxGx28FheFNNkvnkU/answerCallbackQuery "HTTP/1.1 200 OK"
+2026-01-18 15:59:48,900 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8295546782:AAG2NTcrLOiECR9FV7gxGx28FheFNNkvnkU/sendMessage "HTTP/1.1 200 OK"
+2026-01-18 15:59:58,662 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8295546782:AAG2NTcrLOiECR9FV7gxGx28FheFNNkvnkU/getUpdates "HTTP/1.1 200 OK"
+2026-01-18 16:00:00,354 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8295546782:AAG2NTcrLOiECR9FV7gxGx28FheFNNkvnkU/getUpdates "HTTP/1.1 200 OK"
+2026-01-18 16:00:00,847 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8295546782:AAG2NTcrLOiECR9FV7gxGx28FheFNNkvnkU/answerCallbackQuery "HTTP/1.1 200 OK"
+2026-01-18 16:00:01,050 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8295546782:AAG2NTcrLOiECR9FV7gxGx28FheFNNkvnkU/sendMessage "HTTP/1.1 200 OK"
+2026-01-18 16:00:02,971 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8295546782:AAG2NTcrLOiECR9FV7gxGx28FheFNNkvnkU/getUpdates "HTTP/1.1 200 OK"
+2026-01-18 16:00:03,082 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8295546782:AAG2NTcrLOiECR9FV7gxGx28FheFNNkvnkU/answerCallbackQuery "HTTP/1.1 200 OK"
+2026-01-18 16:00:03,230 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8295546782:AAG2NTcrLOiECR9FV7gxGx28FheFNNkvnkU/sendMessage "HTTP/1.1 400 Bad Request"
+2026-01-18 16:00:03,232 - __main__ - ERROR - Ошибка: Button_data_invalid
+Traceback (most recent call last):
+  File "C:\Users\glebe\PycharmProjects\bot\.venv\Lib\site-packages\telegram\ext\_application.py", line 1315, in process_update
+    await coroutine
+  File "C:\Users\glebe\PycharmProjects\bot\.venv\Lib\site-packages\telegram\ext\_handlers\basehandler.py", line 159, in handle_update
+    return await self.callback(update, context)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\glebe\PycharmProjects\bot\bot.py", line 203, in button_callback
+    await quiz(update, context)
+  File "C:\Users\glebe\PycharmProjects\bot\bot.py", line 167, in quiz
+    await message.reply_text(
+    ...<2 lines>...
+    )
+  File "C:\Users\glebe\PycharmProjects\bot\.venv\Lib\site-packages\telegram\_message.py", line 2060, in reply_text
+    return await self.get_bot().send_message(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<21 lines>...
+    )
+    ^
+  File "C:\Users\glebe\PycharmProjects\bot\.venv\Lib\site-packages\telegram\ext\_extbot.py", line 3107, in send_message
+    return await super().send_message(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<23 lines>...
+    )
+    ^
+  File "C:\Users\glebe\PycharmProjects\bot\.venv\Lib\site-packages\telegram\_bot.py", line 1118, in send_message
+    return await self._send_message(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<21 lines>...
+    )
+    ^
+  File "C:\Users\glebe\PycharmProjects\bot\.venv\Lib\site-packages\telegram\ext\_extbot.py", line 634, in _send_message
+    result = await super()._send_message(
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<23 lines>...
+    )
+    ^
+  File "C:\Users\glebe\PycharmProjects\bot\.venv\Lib\site-packages\telegram\_bot.py", line 819, in _send_message
+    result = await self._post(
+             ^^^^^^^^^^^^^^^^^
+    ...<7 lines>...
+    )
+    ^
+  File "C:\Users\glebe\PycharmProjects\bot\.venv\Lib\site-packages\telegram\_bot.py", line 703, in _post
+    return await self._do_post(
+           ^^^^^^^^^^^^^^^^^^^^
+    ...<6 lines>...
+    )
+    ^
+  File "C:\Users\glebe\PycharmProjects\bot\.venv\Lib\site-packages\telegram\ext\_extbot.py", line 372, in _do_post
+    return await super()._do_post(
+           ^^^^^^^^^^^^^^^^^^^^^^^
+    ...<6 lines>...
+    )
+    ^
+  File "C:\Users\glebe\PycharmProjects\bot\.venv\Lib\site-packages\telegram\_bot.py", line 732, in _do_post
+    result = await request.post(
+             ^^^^^^^^^^^^^^^^^^^
+    ...<6 lines>...
+    )
+    ^
+  File "C:\Users\glebe\PycharmProjects\bot\.venv\Lib\site-packages\telegram\request\_baserequest.py", line 198, in post
+    result = await self._request_wrapper(
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<7 lines>...
+    )
+    ^
+  File "C:\Users\glebe\PycharmProjects\bot\.venv\Lib\site-packages\telegram\request\_baserequest.py", line 375, in _request_wrapper
+    raise exception
+telegram.error.BadRequest: Button_data_invalid
+2026-01-18 16:00:05,529 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8295546782:AAG2NTcrLOiECR9FV7gxGx28FheFNNkvnkU/getUpdates "HTTP/1.1 200 OK"
+2026-01-18 16:00:05,640 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8295546782:AAG2NTcrLOiECR9FV7gxGx28FheFNNkvnkU/answerCallbackQuery "HTTP/1.1 200 OK"
+2026-01-18 16:00:05,893 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8295546782:AAG2NTcrLOiECR9FV7gxGx28FheFNNkvnkU/sendMessage "HTTP/1.1 200 OK"
+2026-01-18 16:00:15,712 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8295546782:AAG2NTcrLOiECR9FV7gxGx28FheFNNkvnkU/getUpdates "HTTP/1.1 200 OK"
+2026-01-18 16:00:21,096 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8295546782:AAG2NTcrLOiECR9FV7gxGx28FheFNNkvnkU/getUpdates "HTTP/1.1 200 OK"
+2026-01-18 16:00:21,579 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8295546782:AAG2NTcrLOiECR9FV7gxGx28FheFNNkvnkU/answerCallbackQuery "HTTP/1.1 200 OK"
+2026-01-18 16:00:22,090 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8295546782:AAG2NTcrLOiECR9FV7gxGx28FheFNNkvnkU/sendMessage "HTTP/1.1 200 OK"
+2026-01-18 16:00:23,818 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8295546782:AAG2NTcrLOiECR9FV7gxGx28FheFNNkvnkU/getUpdates "HTTP/1.1 200 OK"
+2026-01-18 16:00:23,927 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8295546782:AAG2NTcrLOiECR9FV7gxGx28FheFNNkvnkU/answerCallbackQuery "HTTP/1.1 200 OK"
+2026-01-18 16:00:24,043 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8295546782:AAG2NTcrLOiECR9FV7gxGx28FheFNNkvnkU/sendMessage "HTTP/1.1 400 Bad Request"
+2026-01-18 16:00:24,045 - __main__ - ERROR - Ошибка: Button_data_invalid
+Traceback (most recent call last):
+  File "C:\Users\glebe\PycharmProjects\bot\.venv\Lib\site-packages\telegram\ext\_application.py", line 1315, in process_update
+    await coroutine
+  File "C:\Users\glebe\PycharmProjects\bot\.venv\Lib\site-packages\telegram\ext\_handlers\basehandler.py", line 159, in handle_update
+    return await self.callback(update, context)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\glebe\PycharmProjects\bot\bot.py", line 203, in button_callback
+    await quiz(update, context)
+  File "C:\Users\glebe\PycharmProjects\bot\bot.py", line 167, in quiz
+    await message.reply_text(
+    ...<2 lines>...
+    )
+  File "C:\Users\glebe\PycharmProjects\bot\.venv\Lib\site-packages\telegram\_message.py", line 2060, in reply_text
+    return await self.get_bot().send_message(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<21 lines>...
+    )
+    ^
+  File "C:\Users\glebe\PycharmProjects\bot\.venv\Lib\site-packages\telegram\ext\_extbot.py", line 3107, in send_message
+    return await super().send_message(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<23 lines>...
+    )
+    ^
+  File "C:\Users\glebe\PycharmProjects\bot\.venv\Lib\site-packages\telegram\_bot.py", line 1118, in send_message
+    return await self._send_message(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<21 lines>...
+    )
+    ^
+  File "C:\Users\glebe\PycharmProjects\bot\.venv\Lib\site-packages\telegram\ext\_extbot.py", line 634, in _send_message
+    result = await super()._send_message(
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<23 lines>...
+    )
+    ^
+  File "C:\Users\glebe\PycharmProjects\bot\.venv\Lib\site-packages\telegram\_bot.py", line 819, in _send_message
+    result = await self._post(
+             ^^^^^^^^^^^^^^^^^
+    ...<7 lines>...
+    )
+    ^
+  File "C:\Users\glebe\PycharmProjects\bot\.venv\Lib\site-packages\telegram\_bot.py", line 703, in _post
+    return await self._do_post(
+           ^^^^^^^^^^^^^^^^^^^^
+    ...<6 lines>...
+    )
+    ^
+  File "C:\Users\glebe\PycharmProjects\bot\.venv\Lib\site-packages\telegram\ext\_extbot.py", line 372, in _do_post
+    return await super()._do_post(
+           ^^^^^^^^^^^^^^^^^^^^^^^
+    ...<6 lines>...
+    )
+    ^
+  File "C:\Users\glebe\PycharmProjects\bot\.venv\Lib\site-packages\telegram\_bot.py", line 732, in _do_post
+    result = await request.post(
+             ^^^^^^^^^^^^^^^^^^^
+    ...<6 lines>...
+    )
+    ^
+  File "C:\Users\glebe\PycharmProjects\bot\.venv\Lib\site-packages\telegram\request\_baserequest.py", line 198, in post
+    result = await self._request_wrapper(
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<7 lines>...
+    )
+    ^
+  File "C:\Users\glebe\PycharmProjects\bot\.venv\Lib\site-packages\telegram\request\_baserequest.py", line 375, in _request_wrapper
+    raise exception
+telegram.error.BadRequest: Button_data_invalid
+2026-01-18 16:00:29,538 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8295546782:AAG2NTcrLOiECR9FV7gxGx28FheFNNkvnkU/getUpdates "HTTP/1.1 200 OK"
+2026-01-18 16:00:30,063 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8295546782:AAG2NTcrLOiECR9FV7gxGx28FheFNNkvnkU/answerCallbackQuery "HTTP/1.1 200 OK"
+2026-01-18 16:00:30,348 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8295546782:AAG2NTcrLOiECR9FV7gxGx28FheFNNkvnkU/sendMessage "HTTP/1.1 200 OK"
+2026-01-18 16:00:39,654 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8295546782:AAG2NTcrLOiECR9FV7gxGx28FheFNNkvnkU/getUpdates "HTTP/1.1 200 OK"
+2026-01-18 16:00:49,765 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8295546782:AAG2NTcrLOiECR9FV7gxGx28FheFNNkvnkU/getUpdates "HTTP/1.1 200 OK"
+2026-01-18 16:00:59,892 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8295546782:AAG2NTcrLOiECR9FV7gxGx28FheFNNkvnkU/getUpdates "HTTP/1.1 200 OK"
+2026-01-18 16:01:08,069 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8295546782:AAG2NTcrLOiECR9FV7gxGx28FheFNNkvnkU/getUpdates "HTTP/1.1 200 OK"
+2026-01-18 16:01:08,611 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8295546782:AAG2NTcrLOiECR9FV7gxGx28FheFNNkvnkU/answerCallbackQuery "HTTP/1.1 200 OK"
+2026-01-18 16:01:08,819 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8295546782:AAG2NTcrLOiECR9FV7gxGx28FheFNNkvnkU/sendMessage "HTTP/1.1 200 OK"
+2026-01-18 16:01:18,186 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8295546782:AAG2NTcrLOiECR9FV7gxGx28FheFNNkvnkU/getUpdates "HTTP/1.1 200 OK"
+2026-01-18 16:01:28,300 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8295546782:AAG2NTcrLOiECR9FV7gxGx28FheFNNkvnkU/getUpdates "HTTP/1.1 200 OK"
+2026-01-18 16:01:38,452 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8295546782:AAG2NTcrLOiECR9FV7gxGx28FheFNNkvnkU/getUpdates "HTTP/1.1 200 OK"
+2026-01-18 16:01:48,564 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8295546782:AAG2NTcrLOiECR9FV7gxGx28FheFNNkvnkU/getUpdates "HTTP/1.1 200 OK"
+2026-01-18 16:01:58,689 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8295546782:AAG2NTcrLOiECR9FV7gxGx28FheFNNkvnkU/getUpdates "HTTP/1.1 200 OK"
+2026-01-18 16:02:08,801 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8295546782:AAG2NTcrLOiECR9FV7gxGx28FheFNNkvnkU/getUpdates "HTTP/1.1 200 OK"
+2026-01-18 16:02:18,958 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8295546782:AAG2NTcrLOiECR9FV7gxGx28FheFNNkvnkU/getUpdates "HTTP/1.1 200 OK"
+2026-01-18 16:02:29,070 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8295546782:AAG2NTcrLOiECR9FV7gxGx28FheFNNkvnkU/getUpdates "HTTP/1.1 200 OK"
+2026-01-18 16:02:39,221 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8295546782:AAG2NTcrLOiECR9FV7gxGx28FheFNNkvnkU/getUpdates "HTTP/1.1 200 OK"
+2026-01-18 16:02:49,335 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8295546782:AAG2NTcrLOiECR9FV7gxGx28FheFNNkvnkU/getUpdates "HTTP/1.1 200 OK"
+2026-01-18 16:02:59,487 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8295546782:AAG2NTcrLOiECR9FV7gxGx28FheFNNkvnkU/getUpdates "HTTP/1.1 200 OK"
+2026-01-18 16:03:09,637 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8295546782:AAG2NTcrLOiECR9FV7gxGx28FheFNNkvnkU/getUpdates "HTTP/1.1 200 OK"
+2026-01-18 16:03:19,788 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8295546782:AAG2NTcrLOiECR9FV7gxGx28FheFNNkvnkU/getUpdates "HTTP/1.1 200 OK"
+2026-01-18 16:03:29,901 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8295546782:AAG2NTcrLOiECR9FV7gxGx28FheFNNkvnkU/getUpdates "HTTP/1.1 200 OK"
+2026-01-18 16:03:40,054 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8295546782:AAG2NTcrLOiECR9FV7gxGx28FheFNNkvnkU/getUpdates "HTTP/1.1 200 OK"
+2026-01-18 16:03:50,203 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8295546782:AAG2NTcrLOiECR9FV7gxGx28FheFNNkvnkU/getUpdates "HTTP/1.1 200 OK"
+2026-01-18 16:04:00,314 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8295546782:AAG2NTcrLOiECR9FV7gxGx28FheFNNkvnkU/getUpdates "HTTP/1.1 200 OK"
+2026-01-18 16:04:10,429 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8295546782:AAG2NTcrLOiECR9FV7gxGx28FheFNNkvnkU/getUpdates "HTTP/1.1 200 OK"
+2026-01-18 16:04:20,542 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8295546782:AAG2NTcrLOiECR9FV7gxGx28FheFNNkvnkU/getUpdates "HTTP/1.1 200 OK"
+2026-01-18 16:04:30,656 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8295546782:AAG2NTcrLOiECR9FV7gxGx28FheFNNkvnkU/getUpdates "HTTP/1.1 200 OK"
+2026-01-18 16:04:40,767 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8295546782:AAG2NTcrLOiECR9FV7gxGx28FheFNNkvnkU/getUpdates "HTTP/1.1 200 OK"
+2026-01-18 16:04:50,878 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8295546782:AAG2NTcrLOiECR9FV7gxGx28FheFNNkvnkU/getUpdates "HTTP/1.1 200 OK"
+2026-01-18 16:05:01,035 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8295546782:AAG2NTcrLOiECR9FV7gxGx28FheFNNkvnkU/getUpdates "HTTP/1.1 200 OK"
+2026-01-18 16:05:11,150 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8295546782:AAG2NTcrLOiECR9FV7gxGx28FheFNNkvnkU/getUpdates "HTTP/1.1 200 OK"
+2026-01-18 16:05:21,269 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8295546782:AAG2NTcrLOiECR9FV7gxGx28FheFNNkvnkU/getUpdates "HTTP/1.1 200 OK"
+2026-01-18 16:05:31,419 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8295546782:AAG2NTcrLOiECR9FV7gxGx28FheFNNkvnkU/getUpdates "HTTP/1.1 200 OK"
+2026-01-18 16:05:41,571 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8295546782:AAG2NTcrLOiECR9FV7gxGx28FheFNNkvnkU/getUpdates "HTTP/1.1 200 OK"
+2026-01-18 16:05:51,682 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8295546782:AAG2NTcrLOiECR9FV7gxGx28FheFNNkvnkU/getUpdates "HTTP/1.1 200 OK"
+2026-01-18 16:06:01,806 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8295546782:AAG2NTcrLOiECR9FV7gxGx28FheFNNkvnkU/getUpdates "HTTP/1.1 200 OK"
+2026-01-18 16:06:11,919 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8295546782:AAG2NTcrLOiECR9FV7gxGx28FheFNNkvnkU/getUpdates "HTTP/1.1 200 OK"
+2026-01-18 16:06:22,069 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8295546782:AAG2NTcrLOiECR9FV7gxGx28FheFNNkvnkU/getUpdates "HTTP/1.1 200 OK"
+2026-01-18 16:06:24,979 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8295546782:AAG2NTcrLOiECR9FV7gxGx28FheFNNkvnkU/getUpdates "HTTP/1.1 200 OK"
+2026-01-18 16:06:25,548 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8295546782:AAG2NTcrLOiECR9FV7gxGx28FheFNNkvnkU/answerCallbackQuery "HTTP/1.1 200 OK"
+2026-01-18 16:06:25,718 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8295546782:AAG2NTcrLOiECR9FV7gxGx28FheFNNkvnkU/sendMessage "HTTP/1.1 200 OK"
+2026-01-18 16:06:35,153 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8295546782:AAG2NTcrLOiECR9FV7gxGx28FheFNNkvnkU/getUpdates "HTTP/1.1 200 OK"
+2026-01-18 16:06:40,925 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8295546782:AAG2NTcrLOiECR9FV7gxGx28FheFNNkvnkU/getUpdates "HTTP/1.1 200 OK"
+2026-01-18 16:06:41,425 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8295546782:AAG2NTcrLOiECR9FV7gxGx28FheFNNkvnkU/answerCallbackQuery "HTTP/1.1 200 OK"
+2026-01-18 16:06:41,564 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8295546782:AAG2NTcrLOiECR9FV7gxGx28FheFNNkvnkU/sendMessage "HTTP/1.1 200 OK"
+2026-01-18 16:06:44,286 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8295546782:AAG2NTcrLOiECR9FV7gxGx28FheFNNkvnkU/getUpdates "HTTP/1.1 200 OK"
+2026-01-18 16:06:44,427 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8295546782:AAG2NTcrLOiECR9FV7gxGx28FheFNNkvnkU/answerCallbackQuery "HTTP/1.1 200 OK"
+2026-01-18 16:06:44,587 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8295546782:AAG2NTcrLOiECR9FV7gxGx28FheFNNkvnkU/sendMessage "HTTP/1.1 400 Bad Request"
+2026-01-18 16:06:44,589 - __main__ - ERROR - Ошибка: Button_data_invalid
+Traceback (most recent call last):
+  File "C:\Users\glebe\PycharmProjects\bot\.venv\Lib\site-packages\telegram\ext\_application.py", line 1315, in process_update
+    await coroutine
+  File "C:\Users\glebe\PycharmProjects\bot\.venv\Lib\site-packages\telegram\ext\_handlers\basehandler.py", line 159, in handle_update
+    return await self.callback(update, context)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\glebe\PycharmProjects\bot\bot.py", line 203, in button_callback
+    await quiz(update, context)
+  File "C:\Users\glebe\PycharmProjects\bot\bot.py", line 167, in quiz
+    await message.reply_text(
+    ...<2 lines>...
+    )
+  File "C:\Users\glebe\PycharmProjects\bot\.venv\Lib\site-packages\telegram\_message.py", line 2060, in reply_text
+    return await self.get_bot().send_message(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<21 lines>...
+    )
+    ^
+  File "C:\Users\glebe\PycharmProjects\bot\.venv\Lib\site-packages\telegram\ext\_extbot.py", line 3107, in send_message
+    return await super().send_message(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<23 lines>...
+    )
+    ^
+  File "C:\Users\glebe\PycharmProjects\bot\.venv\Lib\site-packages\telegram\_bot.py", line 1118, in send_message
+    return await self._send_message(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<21 lines>...
+    )
+    ^
+  File "C:\Users\glebe\PycharmProjects\bot\.venv\Lib\site-packages\telegram\ext\_extbot.py", line 634, in _send_message
+    result = await super()._send_message(
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<23 lines>...
+    )
+    ^
+  File "C:\Users\glebe\PycharmProjects\bot\.venv\Lib\site-packages\telegram\_bot.py", line 819, in _send_message
+    result = await self._post(
+             ^^^^^^^^^^^^^^^^^
+    ...<7 lines>...
+    )
+    ^
+  File "C:\Users\glebe\PycharmProjects\bot\.venv\Lib\site-packages\telegram\_bot.py", line 703, in _post
+    return await self._do_post(
+           ^^^^^^^^^^^^^^^^^^^^
+    ...<6 lines>...
+    )
+    ^
+  File "C:\Users\glebe\PycharmProjects\bot\.venv\Lib\site-packages\telegram\ext\_extbot.py", line 372, in _do_post
+    return await super()._do_post(
+           ^^^^^^^^^^^^^^^^^^^^^^^
+    ...<6 lines>...
+    )
+    ^
+  File "C:\Users\glebe\PycharmProjects\bot\.venv\Lib\site-packages\telegram\_bot.py", line 732, in _do_post
+    result = await request.post(
+             ^^^^^^^^^^^^^^^^^^^
+    ...<6 lines>...
+    )
+    ^
+  File "C:\Users\glebe\PycharmProjects\bot\.venv\Lib\site-packages\telegram\request\_baserequest.py", line 198, in post
+    result = await self._request_wrapper(
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<7 lines>...
+    )
+    ^
+  File "C:\Users\glebe\PycharmProjects\bot\.venv\Lib\site-packages\telegram\request\_baserequest.py", line 375, in _request_wrapper
+    raise exception
+telegram.error.BadRequest: Button_data_invalid
+2026-01-18 16:06:49,582 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8295546782:AAG2NTcrLOiECR9FV7gxGx28FheFNNkvnkU/getUpdates "HTTP/1.1 200 OK"
+2026-01-18 16:06:49,786 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8295546782:AAG2NTcrLOiECR9FV7gxGx28FheFNNkvnkU/answerCallbackQuery "HTTP/1.1 200 OK"
+2026-01-18 16:06:49,926 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8295546782:AAG2NTcrLOiECR9FV7gxGx28FheFNNkvnkU/sendMessage "HTTP/1.1 200 OK"
+2026-01-18 16:06:59,696 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8295546782:AAG2NTcrLOiECR9FV7gxGx28FheFNNkvnkU/getUpdates "HTTP/1.1 200 OK"
+2026-01-18 16:07:02,851 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8295546782:AAG2NTcrLOiECR9FV7gxGx28FheFNNkvnkU/getUpdates "HTTP/1.1 200 OK"
+2026-01-18 16:07:03,513 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8295546782:AAG2NTcrLOiECR9FV7gxGx28FheFNNkvnkU/answerCallbackQuery "HTTP/1.1 200 OK"
+2026-01-18 16:07:03,680 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8295546782:AAG2NTcrLOiECR9FV7gxGx28FheFNNkvnkU/sendMessage "HTTP/1.1 200 OK"
+2026-01-18 16:07:05,497 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8295546782:AAG2NTcrLOiECR9FV7gxGx28FheFNNkvnkU/getUpdates "HTTP/1.1 200 OK"
+2026-01-18 16:07:05,607 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8295546782:AAG2NTcrLOiECR9FV7gxGx28FheFNNkvnkU/answerCallbackQuery "HTTP/1.1 200 OK"
+2026-01-18 16:07:05,753 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8295546782:AAG2NTcrLOiECR9FV7gxGx28FheFNNkvnkU/sendMessage "HTTP/1.1 400 Bad Request"
+2026-01-18 16:07:05,754 - __main__ - ERROR - Ошибка: Button_data_invalid
+Traceback (most recent call last):
+  File "C:\Users\glebe\PycharmProjects\bot\.venv\Lib\site-packages\telegram\ext\_application.py", line 1315, in process_update
+    await coroutine
+  File "C:\Users\glebe\PycharmProjects\bot\.venv\Lib\site-packages\telegram\ext\_handlers\basehandler.py", line 159, in handle_update
+    return await self.callback(update, context)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\glebe\PycharmProjects\bot\bot.py", line 203, in button_callback
+    await quiz(update, context)
+  File "C:\Users\glebe\PycharmProjects\bot\bot.py", line 167, in quiz
+    await message.reply_text(
+    ...<2 lines>...
+    )
+  File "C:\Users\glebe\PycharmProjects\bot\.venv\Lib\site-packages\telegram\_message.py", line 2060, in reply_text
+    return await self.get_bot().send_message(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<21 lines>...
+    )
+    ^
+  File "C:\Users\glebe\PycharmProjects\bot\.venv\Lib\site-packages\telegram\ext\_extbot.py", line 3107, in send_message
+    return await super().send_message(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<23 lines>...
+    )
+    ^
+  File "C:\Users\glebe\PycharmProjects\bot\.venv\Lib\site-packages\telegram\_bot.py", line 1118, in send_message
+    return await self._send_message(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<21 lines>...
+    )
+    ^
+  File "C:\Users\glebe\PycharmProjects\bot\.venv\Lib\site-packages\telegram\ext\_extbot.py", line 634, in _send_message
+    result = await super()._send_message(
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<23 lines>...
+    )
+    ^
+  File "C:\Users\glebe\PycharmProjects\bot\.venv\Lib\site-packages\telegram\_bot.py", line 819, in _send_message
+    result = await self._post(
+             ^^^^^^^^^^^^^^^^^
+    ...<7 lines>...
+    )
+    ^
+  File "C:\Users\glebe\PycharmProjects\bot\.venv\Lib\site-packages\telegram\_bot.py", line 703, in _post
+    return await self._do_post(
+           ^^^^^^^^^^^^^^^^^^^^
+    ...<6 lines>...
+    )
+    ^
+  File "C:\Users\glebe\PycharmProjects\bot\.venv\Lib\site-packages\telegram\ext\_extbot.py", line 372, in _do_post
+    return await super()._do_post(
+           ^^^^^^^^^^^^^^^^^^^^^^^
+    ...<6 lines>...
+    )
+    ^
+  File "C:\Users\glebe\PycharmProjects\bot\.venv\Lib\site-packages\telegram\_bot.py", line 732, in _do_post
+    result = await request.post(
+             ^^^^^^^^^^^^^^^^^^^
+    ...<6 lines>...
+    )
+    ^
+  File "C:\Users\glebe\PycharmProjects\bot\.venv\Lib\site-packages\telegram\request\_baserequest.py", line 198, in post
+    result = await self._request_wrapper(
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<7 lines>...
+    )
+    ^
+  File "C:\Users\glebe\PycharmProjects\bot\.venv\Lib\site-packages\telegram\request\_baserequest.py", line 375, in _request_wrapper
+    raise exception
+telegram.error.BadRequest: Button_data_invalid
+2026-01-18 16:07:12,876 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8295546782:AAG2NTcrLOiECR9FV7gxGx28FheFNNkvnkU/getUpdates "HTTP/1.1 200 OK"
+2026-01-18 16:07:13,355 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8295546782:AAG2NTcrLOiECR9FV7gxGx28FheFNNkvnkU/answerCallbackQuery "HTTP/1.1 200 OK"
+2026-01-18 16:07:13,482 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8295546782:AAG2NTcrLOiECR9FV7gxGx28FheFNNkvnkU/sendMessage "HTTP/1.1 200 OK"
+2026-01-18 16:07:22,991 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8295546782:AAG2NTcrLOiECR9FV7gxGx28FheFNNkvnkU/getUpdates "HTTP/1.1 200 OK"
+2026-01-18 16:07:29,279 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8295546782:AAG2NTcrLOiECR9FV7gxGx28FheFNNkvnkU/getUpdates "HTTP/1.1 200 OK"
+2026-01-18 16:07:29,750 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8295546782:AAG2NTcrLOiECR9FV7gxGx28FheFNNkvnkU/answerCallbackQuery "HTTP/1.1 200 OK"
+2026-01-18 16:07:29,916 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8295546782:AAG2NTcrLOiECR9FV7gxGx28FheFNNkvnkU/sendMessage "HTTP/1.1 200 OK"
+2026-01-18 16:07:34,268 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8295546782:AAG2NTcrLOiECR9FV7gxGx28FheFNNkvnkU/getUpdates "HTTP/1.1 200 OK"
+2026-01-18 16:07:34,381 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8295546782:AAG2NTcrLOiECR9FV7gxGx28FheFNNkvnkU/answerCallbackQuery "HTTP/1.1 200 OK"
+2026-01-18 16:07:34,503 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8295546782:AAG2NTcrLOiECR9FV7gxGx28FheFNNkvnkU/sendMessage "HTTP/1.1 200 OK"
+2026-01-18 16:07:40,954 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8295546782:AAG2NTcrLOiECR9FV7gxGx28FheFNNkvnkU/getUpdates "HTTP/1.1 200 OK"
+2026-01-18 16:07:41,435 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8295546782:AAG2NTcrLOiECR9FV7gxGx28FheFNNkvnkU/answerCallbackQuery "HTTP/1.1 200 OK"
+2026-01-18 16:07:41,801 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8295546782:AAG2NTcrLOiECR9FV7gxGx28FheFNNkvnkU/sendMessage "HTTP/1.1 200 OK"
+2026-01-18 16:07:42,588 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8295546782:AAG2NTcrLOiECR9FV7gxGx28FheFNNkvnkU/getUpdates "HTTP/1.1 200 OK"
+2026-01-18 16:07:42,699 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8295546782:AAG2NTcrLOiECR9FV7gxGx28FheFNNkvnkU/answerCallbackQuery "HTTP/1.1 200 OK"
+2026-01-18 16:07:42,859 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8295546782:AAG2NTcrLOiECR9FV7gxGx28FheFNNkvnkU/sendMessage "HTTP/1.1 200 OK"
+2026-01-18 16:07:52,741 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8295546782:AAG2NTcrLOiECR9FV7gxGx28FheFNNkvnkU/getUpdates "HTTP/1.1 200 OK"
+2026-01-18 16:07:56,990 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8295546782:AAG2NTcrLOiECR9FV7gxGx28FheFNNkvnkU/getUpdates "HTTP/1.1 200 OK"
+2026-01-18 16:07:57,543 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8295546782:AAG2NTcrLOiECR9FV7gxGx28FheFNNkvnkU/answerCallbackQuery "HTTP/1.1 200 OK"
+2026-01-18 16:07:57,667 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8295546782:AAG2NTcrLOiECR9FV7gxGx28FheFNNkvnkU/sendMessage "HTTP/1.1 200 OK"
+2026-01-18 16:07:59,130 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8295546782:AAG2NTcrLOiECR9FV7gxGx28FheFNNkvnkU/getUpdates "HTTP/1.1 200 OK"
+2026-01-18 16:07:59,257 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8295546782:AAG2NTcrLOiECR9FV7gxGx28FheFNNkvnkU/answerCallbackQuery "HTTP/1.1 200 OK"
+2026-01-18 16:07:59,447 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8295546782:AAG2NTcrLOiECR9FV7gxGx28FheFNNkvnkU/sendMessage "HTTP/1.1 200 OK"
+2026-01-18 16:08:04,845 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8295546782:AAG2NTcrLOiECR9FV7gxGx28FheFNNkvnkU/getUpdates "HTTP/1.1 200 OK"
+2026-01-18 16:08:05,337 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8295546782:AAG2NTcrLOiECR9FV7gxGx28FheFNNkvnkU/answerCallbackQuery "HTTP/1.1 200 OK"
+2026-01-18 16:08:05,464 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8295546782:AAG2NTcrLOiECR9FV7gxGx28FheFNNkvnkU/sendMessage "HTTP/1.1 200 OK"
+2026-01-18 16:08:07,250 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8295546782:AAG2NTcrLOiECR9FV7gxGx28FheFNNkvnkU/getUpdates "HTTP/1.1 200 OK"
+2026-01-18 16:08:07,358 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8295546782:AAG2NTcrLOiECR9FV7gxGx28FheFNNkvnkU/answerCallbackQuery "HTTP/1.1 200 OK"
+2026-01-18 16:08:07,518 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8295546782:AAG2NTcrLOiECR9FV7gxGx28FheFNNkvnkU/sendMessage "HTTP/1.1 200 OK"
+2026-01-18 16:08:15,667 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8295546782:AAG2NTcrLOiECR9FV7gxGx28FheFNNkvnkU/getUpdates "HTTP/1.1 200 OK"
+2026-01-18 16:08:16,264 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8295546782:AAG2NTcrLOiECR9FV7gxGx28FheFNNkvnkU/answerCallbackQuery "HTTP/1.1 200 OK"
+2026-01-18 16:08:16,522 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8295546782:AAG2NTcrLOiECR9FV7gxGx28FheFNNkvnkU/sendMessage "HTTP/1.1 200 OK"
+2026-01-18 16:08:18,049 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8295546782:AAG2NTcrLOiECR9FV7gxGx28FheFNNkvnkU/getUpdates "HTTP/1.1 200 OK"
+2026-01-18 16:08:18,206 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8295546782:AAG2NTcrLOiECR9FV7gxGx28FheFNNkvnkU/answerCallbackQuery "HTTP/1.1 200 OK"
+2026-01-18 16:08:18,386 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8295546782:AAG2NTcrLOiECR9FV7gxGx28FheFNNkvnkU/sendMessage "HTTP/1.1 400 Bad Request"
+2026-01-18 16:08:18,388 - __main__ - ERROR - Ошибка: Button_data_invalid
+Traceback (most recent call last):
+  File "C:\Users\glebe\PycharmProjects\bot\.venv\Lib\site-packages\telegram\ext\_application.py", line 1315, in process_update
+    await coroutine
+  File "C:\Users\glebe\PycharmProjects\bot\.venv\Lib\site-packages\telegram\ext\_handlers\basehandler.py", line 159, in handle_update
+    return await self.callback(update, context)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\glebe\PycharmProjects\bot\bot.py", line 203, in button_callback
+    await quiz(update, context)
+  File "C:\Users\glebe\PycharmProjects\bot\bot.py", line 167, in quiz
+    await message.reply_text(
+    ...<2 lines>...
+    )
+  File "C:\Users\glebe\PycharmProjects\bot\.venv\Lib\site-packages\telegram\_message.py", line 2060, in reply_text
+    return await self.get_bot().send_message(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<21 lines>...
+    )
+    ^
+  File "C:\Users\glebe\PycharmProjects\bot\.venv\Lib\site-packages\telegram\ext\_extbot.py", line 3107, in send_message
+    return await super().send_message(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<23 lines>...
+    )
+    ^
+  File "C:\Users\glebe\PycharmProjects\bot\.venv\Lib\site-packages\telegram\_bot.py", line 1118, in send_message
+    return await self._send_message(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<21 lines>...
+    )
+    ^
+  File "C:\Users\glebe\PycharmProjects\bot\.venv\Lib\site-packages\telegram\ext\_extbot.py", line 634, in _send_message
+    result = await super()._send_message(
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<23 lines>...
+    )
+    ^
+  File "C:\Users\glebe\PycharmProjects\bot\.venv\Lib\site-packages\telegram\_bot.py", line 819, in _send_message
+    result = await self._post(
+             ^^^^^^^^^^^^^^^^^
+    ...<7 lines>...
+    )
+    ^
+  File "C:\Users\glebe\PycharmProjects\bot\.venv\Lib\site-packages\telegram\_bot.py", line 703, in _post
+    return await self._do_post(
+           ^^^^^^^^^^^^^^^^^^^^
+    ...<6 lines>...
+    )
+    ^
+  File "C:\Users\glebe\PycharmProjects\bot\.venv\Lib\site-packages\telegram\ext\_extbot.py", line 372, in _do_post
+    return await super()._do_post(
+           ^^^^^^^^^^^^^^^^^^^^^^^
+    ...<6 lines>...
+    )
+    ^
+  File "C:\Users\glebe\PycharmProjects\bot\.venv\Lib\site-packages\telegram\_bot.py", line 732, in _do_post
+    result = await request.post(
+             ^^^^^^^^^^^^^^^^^^^
+    ...<6 lines>...
+    )
+    ^
+  File "C:\Users\glebe\PycharmProjects\bot\.venv\Lib\site-packages\telegram\request\_baserequest.py", line 198, in post
+    result = await self._request_wrapper(
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<7 lines>...
+    )
+    ^
+  File "C:\Users\glebe\PycharmProjects\bot\.venv\Lib\site-packages\telegram\request\_baserequest.py", line 375, in _request_wrapper
+    raise exception
+telegram.error.BadRequest: Button_data_invalid
+2026-01-18 16:08:20,691 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8295546782:AAG2NTcrLOiECR9FV7gxGx28FheFNNkvnkU/getUpdates "HTTP/1.1 200 OK"
+2026-01-18 16:08:20,815 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8295546782:AAG2NTcrLOiECR9FV7gxGx28FheFNNkvnkU/answerCallbackQuery "HTTP/1.1 200 OK"
+2026-01-18 16:08:20,989 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8295546782:AAG2NTcrLOiECR9FV7gxGx28FheFNNkvnkU/sendMessage "HTTP/1.1 200 OK"
+2026-01-18 16:08:30,807 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8295546782:AAG2NTcrLOiECR9FV7gxGx28FheFNNkvnkU/getUpdates "HTTP/1.1 200 OK"
+2026-01-18 16:08:37,330 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8295546782:AAG2NTcrLOiECR9FV7gxGx28FheFNNkvnkU/getUpdates "HTTP/1.1 200 OK"
+2026-01-18 16:08:37,934 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8295546782:AAG2NTcrLOiECR9FV7gxGx28FheFNNkvnkU/answerCallbackQuery "HTTP/1.1 200 OK"
+2026-01-18 16:08:38,089 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8295546782:AAG2NTcrLOiECR9FV7gxGx28FheFNNkvnkU/sendMessage "HTTP/1.1 200 OK"
+2026-01-18 16:08:47,498 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8295546782:AAG2NTcrLOiECR9FV7gxGx28FheFNNkvnkU/getUpdates "HTTP/1.1 200 OK"
+2026-01-18 16:08:57,609 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8295546782:AAG2NTcrLOiECR9FV7gxGx28FheFNNkvnkU/getUpdates "HTTP/1.1 200 OK"
+2026-01-18 16:09:07,720 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8295546782:AAG2NTcrLOiECR9FV7gxGx28FheFNNkvnkU/getUpdates "HTTP/1.1 200 OK"
+2026-01-18 16:09:17,870 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8295546782:AAG2NTcrLOiECR9FV7gxGx28FheFNNkvnkU/getUpdates "HTTP/1.1 200 OK"
+2026-01-18 16:09:27,997 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8295546782:AAG2NTcrLOiECR9FV7gxGx28FheFNNkvnkU/getUpdates "HTTP/1.1 200 OK"
+2026-01-18 16:09:38,110 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8295546782:AAG2NTcrLOiECR9FV7gxGx28FheFNNkvnkU/getUpdates "HTTP/1.1 200 OK"
+2026-01-18 16:09:48,224 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8295546782:AAG2NTcrLOiECR9FV7gxGx28FheFNNkvnkU/getUpdates "HTTP/1.1 200 OK"
+2026-01-18 16:09:58,339 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8295546782:AAG2NTcrLOiECR9FV7gxGx28FheFNNkvnkU/getUpdates "HTTP/1.1 200 OK"
+2026-01-18 16:10:08,450 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8295546782:AAG2NTcrLOiECR9FV7gxGx28FheFNNkvnkU/getUpdates "HTTP/1.1 200 OK"
+2026-01-18 16:10:18,563 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8295546782:AAG2NTcrLOiECR9FV7gxGx28FheFNNkvnkU/getUpdates "HTTP/1.1 200 OK"
+2026-01-18 16:10:28,712 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8295546782:AAG2NTcrLOiECR9FV7gxGx28FheFNNkvnkU/getUpdates "HTTP/1.1 200 OK"
+2026-01-18 16:10:39,199 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8295546782:AAG2NTcrLOiECR9FV7gxGx28FheFNNkvnkU/getUpdates "HTTP/1.1 200 OK"
+2026-01-18 16:10:49,350 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8295546782:AAG2NTcrLOiECR9FV7gxGx28FheFNNkvnkU/getUpdates "HTTP/1.1 200 OK"
+2026-01-18 16:10:59,462 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8295546782:AAG2NTcrLOiECR9FV7gxGx28FheFNNkvnkU/getUpdates "HTTP/1.1 200 OK"
+2026-01-18 16:11:09,575 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8295546782:AAG2NTcrLOiECR9FV7gxGx28FheFNNkvnkU/getUpdates "HTTP/1.1 200 OK"
+2026-01-18 16:11:19,687 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8295546782:AAG2NTcrLOiECR9FV7gxGx28FheFNNkvnkU/getUpdates "HTTP/1.1 200 OK"
+2026-01-18 16:11:29,801 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8295546782:AAG2NTcrLOiECR9FV7gxGx28FheFNNkvnkU/getUpdates "HTTP/1.1 200 OK"
+2026-01-18 16:11:39,912 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8295546782:AAG2NTcrLOiECR9FV7gxGx28FheFNNkvnkU/getUpdates "HTTP/1.1 200 OK"
+2026-01-18 16:11:50,071 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8295546782:AAG2NTcrLOiECR9FV7gxGx28FheFNNkvnkU/getUpdates "HTTP/1.1 200 OK"
+2026-01-18 16:12:00,221 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8295546782:AAG2NTcrLOiECR9FV7gxGx28FheFNNkvnkU/getUpdates "HTTP/1.1 200 OK"
+2026-01-18 16:12:10,341 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8295546782:AAG2NTcrLOiECR9FV7gxGx28FheFNNkvnkU/getUpdates "HTTP/1.1 200 OK"
+2026-01-18 16:12:20,462 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8295546782:AAG2NTcrLOiECR9FV7gxGx28FheFNNkvnkU/getUpdates "HTTP/1.1 200 OK"
+2026-01-18 16:12:30,574 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8295546782:AAG2NTcrLOiECR9FV7gxGx28FheFNNkvnkU/getUpdates "HTTP/1.1 200 OK"
+2026-01-18 16:12:40,691 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8295546782:AAG2NTcrLOiECR9FV7gxGx28FheFNNkvnkU/getUpdates "HTTP/1.1 200 OK"
+2026-01-18 16:12:50,807 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8295546782:AAG2NTcrLOiECR9FV7gxGx28FheFNNkvnkU/getUpdates "HTTP/1.1 200 OK"
+2026-01-18 16:13:00,920 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8295546782:AAG2NTcrLOiECR9FV7gxGx28FheFNNkvnkU/getUpdates "HTTP/1.1 200 OK"
+2026-01-18 16:13:11,067 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8295546782:AAG2NTcrLOiECR9FV7gxGx28FheFNNkvnkU/getUpdates "HTTP/1.1 200 OK"
+2026-01-18 16:13:21,555 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8295546782:AAG2NTcrLOiECR9FV7gxGx28FheFNNkvnkU/getUpdates "HTTP/1.1 200 OK"
+2026-01-18 16:13:31,690 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8295546782:AAG2NTcrLOiECR9FV7gxGx28FheFNNkvnkU/getUpdates "HTTP/1.1 200 OK"
+2026-01-18 16:13:41,794 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8295546782:AAG2NTcrLOiECR9FV7gxGx28FheFNNkvnkU/getUpdates "HTTP/1.1 200 OK"
+2026-01-18 16:13:51,928 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8295546782:AAG2NTcrLOiECR9FV7gxGx28FheFNNkvnkU/getUpdates "HTTP/1.1 200 OK"
+2026-01-18 16:14:02,041 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8295546782:AAG2NTcrLOiECR9FV7gxGx28FheFNNkvnkU/getUpdates "HTTP/1.1 200 OK"
+2026-01-18 16:14:12,173 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8295546782:AAG2NTcrLOiECR9FV7gxGx28FheFNNkvnkU/getUpdates "HTTP/1.1 200 OK"
+2026-01-18 16:14:22,277 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8295546782:AAG2NTcrLOiECR9FV7gxGx28FheFNNkvnkU/getUpdates "HTTP/1.1 200 OK"
+2026-01-18 16:14:32,380 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8295546782:AAG2NTcrLOiECR9FV7gxGx28FheFNNkvnkU/getUpdates "HTTP/1.1 200 OK"
+2026-01-18 16:14:42,485 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8295546782:AAG2NTcrLOiECR9FV7gxGx28FheFNNkvnkU/getUpdates "HTTP/1.1 200 OK"
+2026-01-18 16:14:52,589 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8295546782:AAG2NTcrLOiECR9FV7gxGx28FheFNNkvnkU/getUpdates "HTTP/1.1 200 OK"
+2026-01-18 16:15:02,692 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8295546782:AAG2NTcrLOiECR9FV7gxGx28FheFNNkvnkU/getUpdates "HTTP/1.1 200 OK"
+2026-01-18 16:15:12,825 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8295546782:AAG2NTcrLOiECR9FV7gxGx28FheFNNkvnkU/getUpdates "HTTP/1.1 200 OK"
+2026-01-18 16:15:22,963 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8295546782:AAG2NTcrLOiECR9FV7gxGx28FheFNNkvnkU/getUpdates "HTTP/1.1 200 OK"
+2026-01-18 16:15:33,067 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8295546782:AAG2NTcrLOiECR9FV7gxGx28FheFNNkvnkU/getUpdates "HTTP/1.1 200 OK"
+2026-01-18 16:15:43,167 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8295546782:AAG2NTcrLOiECR9FV7gxGx28FheFNNkvnkU/getUpdates "HTTP/1.1 200 OK"
+2026-01-18 16:15:53,268 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8295546782:AAG2NTcrLOiECR9FV7gxGx28FheFNNkvnkU/getUpdates "HTTP/1.1 200 OK"
+2026-01-18 16:16:03,370 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8295546782:AAG2NTcrLOiECR9FV7gxGx28FheFNNkvnkU/getUpdates "HTTP/1.1 200 OK"
+2026-01-18 16:16:13,472 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8295546782:AAG2NTcrLOiECR9FV7gxGx28FheFNNkvnkU/getUpdates "HTTP/1.1 200 OK"
+2026-01-18 16:16:23,575 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8295546782:AAG2NTcrLOiECR9FV7gxGx28FheFNNkvnkU/getUpdates "HTTP/1.1 200 OK"
+2026-01-18 16:16:33,678 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8295546782:AAG2NTcrLOiECR9FV7gxGx28FheFNNkvnkU/getUpdates "HTTP/1.1 200 OK"
+2026-01-18 16:16:43,797 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8295546782:AAG2NTcrLOiECR9FV7gxGx28FheFNNkvnkU/getUpdates "HTTP/1.1 200 OK"
+2026-01-18 16:16:53,900 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8295546782:AAG2NTcrLOiECR9FV7gxGx28FheFNNkvnkU/getUpdates "HTTP/1.1 200 OK"
+2026-01-18 16:17:04,034 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8295546782:AAG2NTcrLOiECR9FV7gxGx28FheFNNkvnkU/getUpdates "HTTP/1.1 200 OK"
+2026-01-18 16:17:14,167 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8295546782:AAG2NTcrLOiECR9FV7gxGx28FheFNNkvnkU/getUpdates "HTTP/1.1 200 OK"
+2026-01-18 16:17:24,272 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8295546782:AAG2NTcrLOiECR9FV7gxGx28FheFNNkvnkU/getUpdates "HTTP/1.1 200 OK"
+2026-01-18 16:17:34,405 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8295546782:AAG2NTcrLOiECR9FV7gxGx28FheFNNkvnkU/getUpdates "HTTP/1.1 200 OK"
+2026-01-18 16:17:44,513 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8295546782:AAG2NTcrLOiECR9FV7gxGx28FheFNNkvnkU/getUpdates "HTTP/1.1 200 OK"
+2026-01-18 16:17:54,649 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8295546782:AAG2NTcrLOiECR9FV7gxGx28FheFNNkvnkU/getUpdates "HTTP/1.1 200 OK"
+2026-01-18 16:18:04,755 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8295546782:AAG2NTcrLOiECR9FV7gxGx28FheFNNkvnkU/getUpdates "HTTP/1.1 200 OK"
+2026-01-18 16:18:14,890 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8295546782:AAG2NTcrLOiECR9FV7gxGx28FheFNNkvnkU/getUpdates "HTTP/1.1 200 OK"
+2026-01-18 16:18:25,023 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8295546782:AAG2NTcrLOiECR9FV7gxGx28FheFNNkvnkU/getUpdates "HTTP/1.1 200 OK"
+2026-01-18 16:18:35,155 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8295546782:AAG2NTcrLOiECR9FV7gxGx28FheFNNkvnkU/getUpdates "HTTP/1.1 200 OK"
+2026-01-18 16:18:45,286 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8295546782:AAG2NTcrLOiECR9FV7gxGx28FheFNNkvnkU/getUpdates "HTTP/1.1 200 OK"
+2026-01-18 16:18:55,391 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8295546782:AAG2NTcrLOiECR9FV7gxGx28FheFNNkvnkU/getUpdates "HTTP/1.1 200 OK"
+2026-01-18 16:19:05,492 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8295546782:AAG2NTcrLOiECR9FV7gxGx28FheFNNkvnkU/getUpdates "HTTP/1.1 200 OK"
+2026-01-18 16:19:15,596 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8295546782:AAG2NTcrLOiECR9FV7gxGx28FheFNNkvnkU/getUpdates "HTTP/1.1 200 OK"
+2026-01-18 16:19:25,697 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8295546782:AAG2NTcrLOiECR9FV7gxGx28FheFNNkvnkU/getUpdates "HTTP/1.1 200 OK"
+2026-01-18 16:19:32,171 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8295546782:AAG2NTcrLOiECR9FV7gxGx28FheFNNkvnkU/getUpdates "HTTP/1.1 200 OK"
+2026-01-18 16:19:32,736 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8295546782:AAG2NTcrLOiECR9FV7gxGx28FheFNNkvnkU/answerCallbackQuery "HTTP/1.1 200 OK"
+2026-01-18 16:19:32,890 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8295546782:AAG2NTcrLOiECR9FV7gxGx28FheFNNkvnkU/sendMessage "HTTP/1.1 200 OK"
+2026-01-18 16:19:42,275 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8295546782:AAG2NTcrLOiECR9FV7gxGx28FheFNNkvnkU/getUpdates "HTTP/1.1 200 OK"
+2026-01-18 16:19:46,793 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8295546782:AAG2NTcrLOiECR9FV7gxGx28FheFNNkvnkU/getUpdates "HTTP/1.1 200 OK"
+2026-01-18 16:19:47,275 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8295546782:AAG2NTcrLOiECR9FV7gxGx28FheFNNkvnkU/answerCallbackQuery "HTTP/1.1 200 OK"
+2026-01-18 16:19:47,476 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8295546782:AAG2NTcrLOiECR9FV7gxGx28FheFNNkvnkU/sendMessage "HTTP/1.1 200 OK"
+2026-01-18 16:19:49,323 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8295546782:AAG2NTcrLOiECR9FV7gxGx28FheFNNkvnkU/getUpdates "HTTP/1.1 200 OK"
+2026-01-18 16:19:49,496 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8295546782:AAG2NTcrLOiECR9FV7gxGx28FheFNNkvnkU/answerCallbackQuery "HTTP/1.1 200 OK"
+2026-01-18 16:19:49,636 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8295546782:AAG2NTcrLOiECR9FV7gxGx28FheFNNkvnkU/sendMessage "HTTP/1.1 400 Bad Request"
+2026-01-18 16:19:49,638 - __main__ - ERROR - Ошибка: Button_data_invalid
+Traceback (most recent call last):
+  File "C:\Users\glebe\PycharmProjects\bot\.venv\Lib\site-packages\telegram\ext\_application.py", line 1315, in process_update
+    await coroutine
+  File "C:\Users\glebe\PycharmProjects\bot\.venv\Lib\site-packages\telegram\ext\_handlers\basehandler.py", line 159, in handle_update
+    return await self.callback(update, context)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\glebe\PycharmProjects\bot\bot.py", line 203, in button_callback
+    await quiz(update, context)
+  File "C:\Users\glebe\PycharmProjects\bot\bot.py", line 167, in quiz
+    await message.reply_text(
+    ...<2 lines>...
+    )
+  File "C:\Users\glebe\PycharmProjects\bot\.venv\Lib\site-packages\telegram\_message.py", line 2060, in reply_text
+    return await self.get_bot().send_message(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<21 lines>...
+    )
+    ^
+  File "C:\Users\glebe\PycharmProjects\bot\.venv\Lib\site-packages\telegram\ext\_extbot.py", line 3107, in send_message
+    return await super().send_message(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<23 lines>...
+    )
+    ^
+  File "C:\Users\glebe\PycharmProjects\bot\.venv\Lib\site-packages\telegram\_bot.py", line 1118, in send_message
+    return await self._send_message(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<21 lines>...
+    )
+    ^
+  File "C:\Users\glebe\PycharmProjects\bot\.venv\Lib\site-packages\telegram\ext\_extbot.py", line 634, in _send_message
+    result = await super()._send_message(
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<23 lines>...
+    )
+    ^
+  File "C:\Users\glebe\PycharmProjects\bot\.venv\Lib\site-packages\telegram\_bot.py", line 819, in _send_message
+    result = await self._post(
+             ^^^^^^^^^^^^^^^^^
+    ...<7 lines>...
+    )
+    ^
+  File "C:\Users\glebe\PycharmProjects\bot\.venv\Lib\site-packages\telegram\_bot.py", line 703, in _post
+    return await self._do_post(
+           ^^^^^^^^^^^^^^^^^^^^
+    ...<6 lines>...
+    )
+    ^
+  File "C:\Users\glebe\PycharmProjects\bot\.venv\Lib\site-packages\telegram\ext\_extbot.py", line 372, in _do_post
+    return await super()._do_post(
+           ^^^^^^^^^^^^^^^^^^^^^^^
+    ...<6 lines>...
+    )
+    ^
+  File "C:\Users\glebe\PycharmProjects\bot\.venv\Lib\site-packages\telegram\_bot.py", line 732, in _do_post
+    result = await request.post(
+             ^^^^^^^^^^^^^^^^^^^
+    ...<6 lines>...
+    )
+    ^
+  File "C:\Users\glebe\PycharmProjects\bot\.venv\Lib\site-packages\telegram\request\_baserequest.py", line 198, in post
+    result = await self._request_wrapper(
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<7 lines>...
+    )
+    ^
+  File "C:\Users\glebe\PycharmProjects\bot\.venv\Lib\site-packages\telegram\request\_baserequest.py", line 375, in _request_wrapper
+    raise exception
+telegram.error.BadRequest: Button_data_invalid
+2026-01-18 16:19:52,411 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8295546782:AAG2NTcrLOiECR9FV7gxGx28FheFNNkvnkU/getUpdates "HTTP/1.1 200 OK"
+2026-01-18 16:19:52,720 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8295546782:AAG2NTcrLOiECR9FV7gxGx28FheFNNkvnkU/answerCallbackQuery "HTTP/1.1 200 OK"
+2026-01-18 16:19:52,940 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8295546782:AAG2NTcrLOiECR9FV7gxGx28FheFNNkvnkU/sendMessage "HTTP/1.1 200 OK"
+2026-01-18 16:19:59,805 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8295546782:AAG2NTcrLOiECR9FV7gxGx28FheFNNkvnkU/getUpdates "HTTP/1.1 200 OK"
+2026-01-18 16:20:00,287 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8295546782:AAG2NTcrLOiECR9FV7gxGx28FheFNNkvnkU/answerCallbackQuery "HTTP/1.1 200 OK"
+2026-01-18 16:20:00,435 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8295546782:AAG2NTcrLOiECR9FV7gxGx28FheFNNkvnkU/sendMessage "HTTP/1.1 200 OK"
+2026-01-18 16:20:02,149 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8295546782:AAG2NTcrLOiECR9FV7gxGx28FheFNNkvnkU/getUpdates "HTTP/1.1 200 OK"
+2026-01-18 16:20:02,307 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8295546782:AAG2NTcrLOiECR9FV7gxGx28FheFNNkvnkU/answerCallbackQuery "HTTP/1.1 200 OK"
+2026-01-18 16:20:02,582 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8295546782:AAG2NTcrLOiECR9FV7gxGx28FheFNNkvnkU/sendMessage "HTTP/1.1 200 OK"
+2026-01-18 16:20:11,604 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8295546782:AAG2NTcrLOiECR9FV7gxGx28FheFNNkvnkU/getUpdates "HTTP/1.1 200 OK"
+2026-01-18 16:20:12,096 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8295546782:AAG2NTcrLOiECR9FV7gxGx28FheFNNkvnkU/answerCallbackQuery "HTTP/1.1 200 OK"
+2026-01-18 16:20:12,223 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8295546782:AAG2NTcrLOiECR9FV7gxGx28FheFNNkvnkU/sendMessage "HTTP/1.1 200 OK"
+2026-01-18 16:20:13,578 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8295546782:AAG2NTcrLOiECR9FV7gxGx28FheFNNkvnkU/getUpdates "HTTP/1.1 200 OK"
+2026-01-18 16:20:13,706 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8295546782:AAG2NTcrLOiECR9FV7gxGx28FheFNNkvnkU/answerCallbackQuery "HTTP/1.1 200 OK"
+2026-01-18 16:20:13,927 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8295546782:AAG2NTcrLOiECR9FV7gxGx28FheFNNkvnkU/sendMessage "HTTP/1.1 200 OK"
+2026-01-18 16:20:18,854 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8295546782:AAG2NTcrLOiECR9FV7gxGx28FheFNNkvnkU/getUpdates "HTTP/1.1 200 OK"
+2026-01-18 16:20:19,065 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8295546782:AAG2NTcrLOiECR9FV7gxGx28FheFNNkvnkU/answerCallbackQuery "HTTP/1.1 200 OK"
+2026-01-18 16:20:19,232 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8295546782:AAG2NTcrLOiECR9FV7gxGx28FheFNNkvnkU/sendMessage "HTTP/1.1 200 OK"
+2026-01-18 16:20:28,957 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8295546782:AAG2NTcrLOiECR9FV7gxGx28FheFNNkvnkU/getUpdates "HTTP/1.1 200 OK"
+2026-01-18 16:20:39,060 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8295546782:AAG2NTcrLOiECR9FV7gxGx28FheFNNkvnkU/getUpdates "HTTP/1.1 200 OK"
+2026-01-18 16:20:49,190 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8295546782:AAG2NTcrLOiECR9FV7gxGx28FheFNNkvnkU/getUpdates "HTTP/1.1 200 OK"
+2026-01-18 16:20:59,320 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8295546782:AAG2NTcrLOiECR9FV7gxGx28FheFNNkvnkU/getUpdates "HTTP/1.1 200 OK"
+2026-01-18 16:21:09,421 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8295546782:AAG2NTcrLOiECR9FV7gxGx28FheFNNkvnkU/getUpdates "HTTP/1.1 200 OK"
+2026-01-18 16:21:19,521 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8295546782:AAG2NTcrLOiECR9FV7gxGx28FheFNNkvnkU/getUpdates "HTTP/1.1 200 OK"
+2026-01-18 16:21:29,621 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8295546782:AAG2NTcrLOiECR9FV7gxGx28FheFNNkvnkU/getUpdates "HTTP/1.1 200 OK"
+2026-01-18 16:21:39,756 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8295546782:AAG2NTcrLOiECR9FV7gxGx28FheFNNkvnkU/getUpdates "HTTP/1.1 200 OK"
+2026-01-18 16:21:49,859 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8295546782:AAG2NTcrLOiECR9FV7gxGx28FheFNNkvnkU/getUpdates "HTTP/1.1 200 OK"
+2026-01-18 16:21:59,962 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8295546782:AAG2NTcrLOiECR9FV7gxGx28FheFNNkvnkU/getUpdates "HTTP/1.1 200 OK"
+2026-01-18 16:22:10,063 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8295546782:AAG2NTcrLOiECR9FV7gxGx28FheFNNkvnkU/getUpdates "HTTP/1.1 200 OK"
+2026-01-18 16:22:20,171 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8295546782:AAG2NTcrLOiECR9FV7gxGx28FheFNNkvnkU/getUpdates "HTTP/1.1 200 OK"
+2026-01-18 16:22:30,305 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8295546782:AAG2NTcrLOiECR9FV7gxGx28FheFNNkvnkU/getUpdates "HTTP/1.1 200 OK"
+2026-01-18 16:22:40,408 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8295546782:AAG2NTcrLOiECR9FV7gxGx28FheFNNkvnkU/getUpdates "HTTP/1.1 200 OK"
+2026-01-18 16:22:50,512 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8295546782:AAG2NTcrLOiECR9FV7gxGx28FheFNNkvnkU/getUpdates "HTTP/1.1 200 OK"
+2026-01-18 16:23:00,612 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8295546782:AAG2NTcrLOiECR9FV7gxGx28FheFNNkvnkU/getUpdates "HTTP/1.1 200 OK"
+2026-01-18 16:23:10,745 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8295546782:AAG2NTcrLOiECR9FV7gxGx28FheFNNkvnkU/getUpdates "HTTP/1.1 200 OK"
+2026-01-18 16:23:20,845 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8295546782:AAG2NTcrLOiECR9FV7gxGx28FheFNNkvnkU/getUpdates "HTTP/1.1 200 OK"
+2026-01-18 16:23:30,950 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8295546782:AAG2NTcrLOiECR9FV7gxGx28FheFNNkvnkU/getUpdates "HTTP/1.1 200 OK"
+2026-01-18 16:23:41,087 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8295546782:AAG2NTcrLOiECR9FV7gxGx28FheFNNkvnkU/getUpdates "HTTP/1.1 200 OK"
+2026-01-18 16:23:51,196 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8295546782:AAG2NTcrLOiECR9FV7gxGx28FheFNNkvnkU/getUpdates "HTTP/1.1 200 OK"
+2026-01-18 16:24:01,300 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8295546782:AAG2NTcrLOiECR9FV7gxGx28FheFNNkvnkU/getUpdates "HTTP/1.1 200 OK"
+2026-01-18 16:24:11,401 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8295546782:AAG2NTcrLOiECR9FV7gxGx28FheFNNkvnkU/getUpdates "HTTP/1.1 200 OK"
+2026-01-18 16:24:21,533 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8295546782:AAG2NTcrLOiECR9FV7gxGx28FheFNNkvnkU/getUpdates "HTTP/1.1 200 OK"
+2026-01-18 16:24:31,634 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8295546782:AAG2NTcrLOiECR9FV7gxGx28FheFNNkvnkU/getUpdates "HTTP/1.1 200 OK"
+2026-01-18 16:24:41,739 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8295546782:AAG2NTcrLOiECR9FV7gxGx28FheFNNkvnkU/getUpdates "HTTP/1.1 200 OK"
+2026-01-18 16:24:51,844 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8295546782:AAG2NTcrLOiECR9FV7gxGx28FheFNNkvnkU/getUpdates "HTTP/1.1 200 OK"
+2026-01-18 16:25:01,948 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8295546782:AAG2NTcrLOiECR9FV7gxGx28FheFNNkvnkU/getUpdates "HTTP/1.1 200 OK"
+2026-01-18 16:25:12,053 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8295546782:AAG2NTcrLOiECR9FV7gxGx28FheFNNkvnkU/getUpdates "HTTP/1.1 200 OK"
+2026-01-18 16:25:22,159 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8295546782:AAG2NTcrLOiECR9FV7gxGx28FheFNNkvnkU/getUpdates "HTTP/1.1 200 OK"
+2026-01-18 16:25:32,298 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8295546782:AAG2NTcrLOiECR9FV7gxGx28FheFNNkvnkU/getUpdates "HTTP/1.1 200 OK"
+2026-01-18 16:25:42,399 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8295546782:AAG2NTcrLOiECR9FV7gxGx28FheFNNkvnkU/getUpdates "HTTP/1.1 200 OK"
+2026-01-18 16:25:52,503 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8295546782:AAG2NTcrLOiECR9FV7gxGx28FheFNNkvnkU/getUpdates "HTTP/1.1 200 OK"
+2026-01-18 16:26:02,640 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8295546782:AAG2NTcrLOiECR9FV7gxGx28FheFNNkvnkU/getUpdates "HTTP/1.1 200 OK"
+2026-01-18 16:26:12,746 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8295546782:AAG2NTcrLOiECR9FV7gxGx28FheFNNkvnkU/getUpdates "HTTP/1.1 200 OK"
+2026-01-18 16:26:22,894 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8295546782:AAG2NTcrLOiECR9FV7gxGx28FheFNNkvnkU/getUpdates "HTTP/1.1 200 OK"
+2026-01-18 16:26:32,998 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8295546782:AAG2NTcrLOiECR9FV7gxGx28FheFNNkvnkU/getUpdates "HTTP/1.1 200 OK"
+2026-01-18 16:26:43,100 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8295546782:AAG2NTcrLOiECR9FV7gxGx28FheFNNkvnkU/getUpdates "HTTP/1.1 200 OK"
+2026-01-18 16:26:53,206 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8295546782:AAG2NTcrLOiECR9FV7gxGx28FheFNNkvnkU/getUpdates "HTTP/1.1 200 OK"
+2026-01-18 16:27:03,308 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8295546782:AAG2NTcrLOiECR9FV7gxGx28FheFNNkvnkU/getUpdates "HTTP/1.1 200 OK"
+2026-01-18 16:27:13,411 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8295546782:AAG2NTcrLOiECR9FV7gxGx28FheFNNkvnkU/getUpdates "HTTP/1.1 200 OK"
+2026-01-18 16:27:23,516 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8295546782:AAG2NTcrLOiECR9FV7gxGx28FheFNNkvnkU/getUpdates "HTTP/1.1 200 OK"
+2026-01-18 16:27:33,617 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8295546782:AAG2NTcrLOiECR9FV7gxGx28FheFNNkvnkU/getUpdates "HTTP/1.1 200 OK"
+2026-01-18 16:27:43,719 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8295546782:AAG2NTcrLOiECR9FV7gxGx28FheFNNkvnkU/getUpdates "HTTP/1.1 200 OK"
+2026-01-18 16:27:53,821 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8295546782:AAG2NTcrLOiECR9FV7gxGx28FheFNNkvnkU/getUpdates "HTTP/1.1 200 OK"
+2026-01-18 16:28:03,924 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8295546782:AAG2NTcrLOiECR9FV7gxGx28FheFNNkvnkU/getUpdates "HTTP/1.1 200 OK"
+2026-01-18 16:28:14,024 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8295546782:AAG2NTcrLOiECR9FV7gxGx28FheFNNkvnkU/getUpdates "HTTP/1.1 200 OK"
+2026-01-18 16:28:24,126 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8295546782:AAG2NTcrLOiECR9FV7gxGx28FheFNNkvnkU/getUpdates "HTTP/1.1 200 OK"
+2026-01-18 16:28:34,229 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8295546782:AAG2NTcrLOiECR9FV7gxGx28FheFNNkvnkU/getUpdates "HTTP/1.1 200 OK"
+2026-01-18 16:28:44,332 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8295546782:AAG2NTcrLOiECR9FV7gxGx28FheFNNkvnkU/getUpdates "HTTP/1.1 200 OK"
+2026-01-18 16:28:54,432 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8295546782:AAG2NTcrLOiECR9FV7gxGx28FheFNNkvnkU/getUpdates "HTTP/1.1 200 OK"
+2026-01-18 16:29:02,097 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8295546782:AAG2NTcrLOiECR9FV7gxGx28FheFNNkvnkU/getUpdates "HTTP/1.1 200 OK"
+2026-01-18 16:29:02,645 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8295546782:AAG2NTcrLOiECR9FV7gxGx28FheFNNkvnkU/answerCallbackQuery "HTTP/1.1 200 OK"
+2026-01-18 21:48:53,021 - __main__ - INFO - Получен сигнал 2, завершаем бота...
+2026-01-18 21:48:53,022 - __main__ - ERROR - Ошибка: Cannot run the event loop while another loop is running
+Traceback (most recent call last):
+  File "C:\Users\glebe\PycharmProjects\bot\.venv\Lib\site-packages\telegram\ext\_application.py", line 1315, in process_update
+    await coroutine
+  File "C:\Users\glebe\PycharmProjects\bot\.venv\Lib\site-packages\telegram\ext\_handlers\basehandler.py", line 159, in handle_update
+    return await self.callback(update, context)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\glebe\PycharmProjects\bot\bot.py", line 203, in button_callback
+    await quiz(update, context)
+  File "C:\Users\glebe\PycharmProjects\bot\bot.py", line 130, in quiz
+    available_names = [n for n in names if n not in qtrs]
+                       ^
+  File "C:\Users\glebe\PycharmProjects\bot\bot.py", line 235, in signal_handler
+    loop.run_until_complete(application.stop())
+    ~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\glebe\AppData\Local\Programs\Python\Python313\Lib\asyncio\base_events.py", line 701, in run_until_complete
+    self._check_running()
+    ~~~~~~~~~~~~~~~~~~~^^
+  File "C:\Users\glebe\AppData\Local\Programs\Python\Python313\Lib\asyncio\base_events.py", line 639, in _check_running
+    raise RuntimeError(
+        'Cannot run the event loop while another loop is running')
+RuntimeError: Cannot run the event loop while another loop is running
+2026-01-18 21:48:53,063 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8295546782:AAG2NTcrLOiECR9FV7gxGx28FheFNNkvnkU/getUpdates "HTTP/1.1 200 OK"
+2026-01-18 21:48:53,683 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8295546782:AAG2NTcrLOiECR9FV7gxGx28FheFNNkvnkU/answerCallbackQuery "HTTP/1.1 400 Bad Request"
+2026-01-18 21:48:53,684 - __main__ - ERROR - Ошибка: Query is too old and response timeout expired or query id is invalid
+Traceback (most recent call last):
+  File "C:\Users\glebe\PycharmProjects\bot\.venv\Lib\site-packages\telegram\ext\_application.py", line 1315, in process_update
+    await coroutine
+  File "C:\Users\glebe\PycharmProjects\bot\.venv\Lib\site-packages\telegram\ext\_handlers\basehandler.py", line 159, in handle_update
+    return await self.callback(update, context)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\glebe\PycharmProjects\bot\bot.py", line 200, in button_callback
+    await query.answer()
+  File "C:\Users\glebe\PycharmProjects\bot\.venv\Lib\site-packages\telegram\_callbackquery.py", line 189, in answer
+    return await self.get_bot().answer_callback_query(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<10 lines>...
+    )
+    ^
+  File "C:\Users\glebe\PycharmProjects\bot\.venv\Lib\site-packages\telegram\ext\_extbot.py", line 972, in answer_callback_query
+    return await super().answer_callback_query(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<10 lines>...
+    )
+    ^
+  File "C:\Users\glebe\PycharmProjects\bot\.venv\Lib\site-packages\telegram\_bot.py", line 4360, in answer_callback_query
+    return await self._post(
+           ^^^^^^^^^^^^^^^^^
+    ...<7 lines>...
+    )
+    ^
+  File "C:\Users\glebe\PycharmProjects\bot\.venv\Lib\site-packages\telegram\_bot.py", line 703, in _post
+    return await self._do_post(
+           ^^^^^^^^^^^^^^^^^^^^
+    ...<6 lines>...
+    )
+    ^
+  File "C:\Users\glebe\PycharmProjects\bot\.venv\Lib\site-packages\telegram\ext\_extbot.py", line 372, in _do_post
+    return await super()._do_post(
+           ^^^^^^^^^^^^^^^^^^^^^^^
+    ...<6 lines>...
+    )
+    ^
+  File "C:\Users\glebe\PycharmProjects\bot\.venv\Lib\site-packages\telegram\_bot.py", line 732, in _do_post
+    result = await request.post(
+             ^^^^^^^^^^^^^^^^^^^
+    ...<6 lines>...
+    )
+    ^
+  File "C:\Users\glebe\PycharmProjects\bot\.venv\Lib\site-packages\telegram\request\_baserequest.py", line 198, in post
+    result = await self._request_wrapper(
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<7 lines>...
+    )
+    ^
+  File "C:\Users\glebe\PycharmProjects\bot\.venv\Lib\site-packages\telegram\request\_baserequest.py", line 375, in _request_wrapper
+    raise exception
+telegram.error.BadRequest: Query is too old and response timeout expired or query id is invalid
+2026-01-19 22:17:57,689 - __main__ - INFO - Загружено цитат: 1544, уникальных имен: 731
+2026-01-19 22:17:57,689 - __main__ - WARNING - Используется токен по умолчанию!
+2026-01-19 22:18:02,787 - __main__ - INFO - Бот запускается...
+2026-01-19 22:18:03,173 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8295546782:AAG2NTcrLOiECR9FV7gxGx28FheFNNkvnkU/getMe "HTTP/1.1 200 OK"
+2026-01-19 22:18:03,347 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8295546782:AAG2NTcrLOiECR9FV7gxGx28FheFNNkvnkU/deleteWebhook "HTTP/1.1 200 OK"
+2026-01-19 22:18:03,352 - telegram.ext.Application - INFO - Application started
+2026-01-19 22:18:05,635 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8295546782:AAG2NTcrLOiECR9FV7gxGx28FheFNNkvnkU/getUpdates "HTTP/1.1 200 OK"
+2026-01-19 22:18:05,883 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8295546782:AAG2NTcrLOiECR9FV7gxGx28FheFNNkvnkU/sendMessage "HTTP/1.1 200 OK"
+2026-01-19 22:18:09,243 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8295546782:AAG2NTcrLOiECR9FV7gxGx28FheFNNkvnkU/getUpdates "HTTP/1.1 200 OK"
+2026-01-19 22:18:09,752 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8295546782:AAG2NTcrLOiECR9FV7gxGx28FheFNNkvnkU/answerCallbackQuery "HTTP/1.1 200 OK"
+2026-01-19 22:18:10,005 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8295546782:AAG2NTcrLOiECR9FV7gxGx28FheFNNkvnkU/sendMessage "HTTP/1.1 200 OK"
+2026-01-19 22:18:19,760 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8295546782:AAG2NTcrLOiECR9FV7gxGx28FheFNNkvnkU/getUpdates "HTTP/1.1 200 OK"
+2026-01-19 22:18:24,262 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8295546782:AAG2NTcrLOiECR9FV7gxGx28FheFNNkvnkU/getUpdates "HTTP/1.1 200 OK"
+2026-01-19 22:18:24,607 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8295546782:AAG2NTcrLOiECR9FV7gxGx28FheFNNkvnkU/answerCallbackQuery "HTTP/1.1 200 OK"
+2026-01-19 22:18:24,832 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8295546782:AAG2NTcrLOiECR9FV7gxGx28FheFNNkvnkU/sendMessage "HTTP/1.1 200 OK"
+2026-01-19 22:18:30,737 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8295546782:AAG2NTcrLOiECR9FV7gxGx28FheFNNkvnkU/getUpdates "HTTP/1.1 200 OK"
+2026-01-19 22:18:31,092 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8295546782:AAG2NTcrLOiECR9FV7gxGx28FheFNNkvnkU/answerCallbackQuery "HTTP/1.1 200 OK"
+2026-01-19 22:18:31,255 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8295546782:AAG2NTcrLOiECR9FV7gxGx28FheFNNkvnkU/sendMessage "HTTP/1.1 200 OK"
+2026-01-19 22:18:39,190 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8295546782:AAG2NTcrLOiECR9FV7gxGx28FheFNNkvnkU/getUpdates "HTTP/1.1 200 OK"
+2026-01-19 22:18:39,531 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8295546782:AAG2NTcrLOiECR9FV7gxGx28FheFNNkvnkU/answerCallbackQuery "HTTP/1.1 200 OK"
+2026-01-19 22:18:39,756 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8295546782:AAG2NTcrLOiECR9FV7gxGx28FheFNNkvnkU/sendMessage "HTTP/1.1 200 OK"
+2026-01-19 22:18:42,040 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8295546782:AAG2NTcrLOiECR9FV7gxGx28FheFNNkvnkU/getUpdates "HTTP/1.1 200 OK"
+2026-01-19 22:18:42,186 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8295546782:AAG2NTcrLOiECR9FV7gxGx28FheFNNkvnkU/answerCallbackQuery "HTTP/1.1 200 OK"
+2026-01-19 22:18:42,354 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8295546782:AAG2NTcrLOiECR9FV7gxGx28FheFNNkvnkU/sendMessage "HTTP/1.1 200 OK"
+2026-01-19 22:18:49,120 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8295546782:AAG2NTcrLOiECR9FV7gxGx28FheFNNkvnkU/getUpdates "HTTP/1.1 200 OK"
+2026-01-19 22:18:49,426 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8295546782:AAG2NTcrLOiECR9FV7gxGx28FheFNNkvnkU/answerCallbackQuery "HTTP/1.1 200 OK"
+2026-01-19 22:18:49,647 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8295546782:AAG2NTcrLOiECR9FV7gxGx28FheFNNkvnkU/sendMessage "HTTP/1.1 200 OK"
+2026-01-19 22:18:55,575 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8295546782:AAG2NTcrLOiECR9FV7gxGx28FheFNNkvnkU/getUpdates "HTTP/1.1 200 OK"
+2026-01-19 22:18:55,878 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8295546782:AAG2NTcrLOiECR9FV7gxGx28FheFNNkvnkU/answerCallbackQuery "HTTP/1.1 200 OK"
+2026-01-19 22:18:56,071 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8295546782:AAG2NTcrLOiECR9FV7gxGx28FheFNNkvnkU/sendMessage "HTTP/1.1 200 OK"
+2026-01-19 22:19:05,745 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8295546782:AAG2NTcrLOiECR9FV7gxGx28FheFNNkvnkU/getUpdates "HTTP/1.1 200 OK"
+2026-01-19 22:19:08,655 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8295546782:AAG2NTcrLOiECR9FV7gxGx28FheFNNkvnkU/getUpdates "HTTP/1.1 200 OK"
+2026-01-19 22:19:08,991 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8295546782:AAG2NTcrLOiECR9FV7gxGx28FheFNNkvnkU/answerCallbackQuery "HTTP/1.1 200 OK"
+2026-01-19 22:19:09,266 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8295546782:AAG2NTcrLOiECR9FV7gxGx28FheFNNkvnkU/sendMessage "HTTP/1.1 200 OK"
+2026-01-19 22:19:10,298 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8295546782:AAG2NTcrLOiECR9FV7gxGx28FheFNNkvnkU/getUpdates "HTTP/1.1 200 OK"
+2026-01-19 22:19:10,465 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8295546782:AAG2NTcrLOiECR9FV7gxGx28FheFNNkvnkU/answerCallbackQuery "HTTP/1.1 200 OK"
+2026-01-19 22:19:10,625 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8295546782:AAG2NTcrLOiECR9FV7gxGx28FheFNNkvnkU/sendMessage "HTTP/1.1 400 Bad Request"
+2026-01-19 22:19:10,628 - __main__ - ERROR - Ошибка: Button_data_invalid
+Traceback (most recent call last):
+  File "C:\Users\glebe\PycharmProjects\bot\.venv\Lib\site-packages\telegram\ext\_application.py", line 1315, in process_update
+    await coroutine
+  File "C:\Users\glebe\PycharmProjects\bot\.venv\Lib\site-packages\telegram\ext\_handlers\basehandler.py", line 159, in handle_update
+    return await self.callback(update, context)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\glebe\PycharmProjects\bot\bot.py", line 203, in button_callback
+    await quiz(update, context)
+  File "C:\Users\glebe\PycharmProjects\bot\bot.py", line 167, in quiz
+    await message.reply_text(
+    ...<2 lines>...
+    )
+  File "C:\Users\glebe\PycharmProjects\bot\.venv\Lib\site-packages\telegram\_message.py", line 2060, in reply_text
+    return await self.get_bot().send_message(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<21 lines>...
+    )
+    ^
+  File "C:\Users\glebe\PycharmProjects\bot\.venv\Lib\site-packages\telegram\ext\_extbot.py", line 3107, in send_message
+    return await super().send_message(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<23 lines>...
+    )
+    ^
+  File "C:\Users\glebe\PycharmProjects\bot\.venv\Lib\site-packages\telegram\_bot.py", line 1118, in send_message
+    return await self._send_message(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<21 lines>...
+    )
+    ^
+  File "C:\Users\glebe\PycharmProjects\bot\.venv\Lib\site-packages\telegram\ext\_extbot.py", line 634, in _send_message
+    result = await super()._send_message(
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<23 lines>...
+    )
+    ^
+  File "C:\Users\glebe\PycharmProjects\bot\.venv\Lib\site-packages\telegram\_bot.py", line 819, in _send_message
+    result = await self._post(
+             ^^^^^^^^^^^^^^^^^
+    ...<7 lines>...
+    )
+    ^
+  File "C:\Users\glebe\PycharmProjects\bot\.venv\Lib\site-packages\telegram\_bot.py", line 703, in _post
+    return await self._do_post(
+           ^^^^^^^^^^^^^^^^^^^^
+    ...<6 lines>...
+    )
+    ^
+  File "C:\Users\glebe\PycharmProjects\bot\.venv\Lib\site-packages\telegram\ext\_extbot.py", line 372, in _do_post
+    return await super()._do_post(
+           ^^^^^^^^^^^^^^^^^^^^^^^
+    ...<6 lines>...
+    )
+    ^
+  File "C:\Users\glebe\PycharmProjects\bot\.venv\Lib\site-packages\telegram\_bot.py", line 732, in _do_post
+    result = await request.post(
+             ^^^^^^^^^^^^^^^^^^^
+    ...<6 lines>...
+    )
+    ^
+  File "C:\Users\glebe\PycharmProjects\bot\.venv\Lib\site-packages\telegram\request\_baserequest.py", line 198, in post
+    result = await self._request_wrapper(
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<7 lines>...
+    )
+    ^
+  File "C:\Users\glebe\PycharmProjects\bot\.venv\Lib\site-packages\telegram\request\_baserequest.py", line 375, in _request_wrapper
+    raise exception
+telegram.error.BadRequest: Button_data_invalid
+2026-01-19 22:19:13,640 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8295546782:AAG2NTcrLOiECR9FV7gxGx28FheFNNkvnkU/getUpdates "HTTP/1.1 200 OK"
+2026-01-19 22:19:13,922 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8295546782:AAG2NTcrLOiECR9FV7gxGx28FheFNNkvnkU/answerCallbackQuery "HTTP/1.1 200 OK"
+2026-01-19 22:19:14,170 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8295546782:AAG2NTcrLOiECR9FV7gxGx28FheFNNkvnkU/sendMessage "HTTP/1.1 200 OK"
+2026-01-19 22:19:21,014 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8295546782:AAG2NTcrLOiECR9FV7gxGx28FheFNNkvnkU/getUpdates "HTTP/1.1 200 OK"
+2026-01-19 22:19:21,360 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8295546782:AAG2NTcrLOiECR9FV7gxGx28FheFNNkvnkU/answerCallbackQuery "HTTP/1.1 200 OK"
+2026-01-19 22:19:21,462 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8295546782:AAG2NTcrLOiECR9FV7gxGx28FheFNNkvnkU/sendMessage "HTTP/1.1 200 OK"
+2026-01-19 22:19:23,123 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8295546782:AAG2NTcrLOiECR9FV7gxGx28FheFNNkvnkU/getUpdates "HTTP/1.1 200 OK"
+2026-01-19 22:19:23,367 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8295546782:AAG2NTcrLOiECR9FV7gxGx28FheFNNkvnkU/answerCallbackQuery "HTTP/1.1 200 OK"
+2026-01-19 22:19:23,579 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8295546782:AAG2NTcrLOiECR9FV7gxGx28FheFNNkvnkU/sendMessage "HTTP/1.1 200 OK"
+2026-01-19 22:19:28,784 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8295546782:AAG2NTcrLOiECR9FV7gxGx28FheFNNkvnkU/getUpdates "HTTP/1.1 200 OK"
+2026-01-19 22:19:29,146 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8295546782:AAG2NTcrLOiECR9FV7gxGx28FheFNNkvnkU/answerCallbackQuery "HTTP/1.1 200 OK"
+2026-01-19 22:19:29,338 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8295546782:AAG2NTcrLOiECR9FV7gxGx28FheFNNkvnkU/sendMessage "HTTP/1.1 200 OK"
+2026-01-19 22:19:30,958 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8295546782:AAG2NTcrLOiECR9FV7gxGx28FheFNNkvnkU/getUpdates "HTTP/1.1 200 OK"
+2026-01-19 22:19:31,406 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8295546782:AAG2NTcrLOiECR9FV7gxGx28FheFNNkvnkU/answerCallbackQuery "HTTP/1.1 200 OK"
+2026-01-19 22:19:31,651 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8295546782:AAG2NTcrLOiECR9FV7gxGx28FheFNNkvnkU/sendMessage "HTTP/1.1 200 OK"
+2026-01-19 22:19:38,516 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8295546782:AAG2NTcrLOiECR9FV7gxGx28FheFNNkvnkU/getUpdates "HTTP/1.1 200 OK"
+2026-01-19 22:19:38,847 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8295546782:AAG2NTcrLOiECR9FV7gxGx28FheFNNkvnkU/answerCallbackQuery "HTTP/1.1 200 OK"
+2026-01-19 22:19:39,102 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8295546782:AAG2NTcrLOiECR9FV7gxGx28FheFNNkvnkU/sendMessage "HTTP/1.1 200 OK"
+2026-01-19 22:19:40,770 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8295546782:AAG2NTcrLOiECR9FV7gxGx28FheFNNkvnkU/getUpdates "HTTP/1.1 200 OK"
+2026-01-19 22:19:41,028 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8295546782:AAG2NTcrLOiECR9FV7gxGx28FheFNNkvnkU/answerCallbackQuery "HTTP/1.1 200 OK"
+2026-01-19 22:19:41,232 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8295546782:AAG2NTcrLOiECR9FV7gxGx28FheFNNkvnkU/sendMessage "HTTP/1.1 200 OK"
+2026-01-19 22:19:48,309 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8295546782:AAG2NTcrLOiECR9FV7gxGx28FheFNNkvnkU/getUpdates "HTTP/1.1 200 OK"
+2026-01-19 22:19:48,682 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8295546782:AAG2NTcrLOiECR9FV7gxGx28FheFNNkvnkU/answerCallbackQuery "HTTP/1.1 200 OK"
+2026-01-19 22:19:48,923 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8295546782:AAG2NTcrLOiECR9FV7gxGx28FheFNNkvnkU/sendMessage "HTTP/1.1 200 OK"
+2026-01-19 22:19:50,410 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8295546782:AAG2NTcrLOiECR9FV7gxGx28FheFNNkvnkU/getUpdates "HTTP/1.1 200 OK"
+2026-01-19 22:19:50,550 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8295546782:AAG2NTcrLOiECR9FV7gxGx28FheFNNkvnkU/answerCallbackQuery "HTTP/1.1 200 OK"
+2026-01-19 22:19:50,750 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8295546782:AAG2NTcrLOiECR9FV7gxGx28FheFNNkvnkU/sendMessage "HTTP/1.1 200 OK"
+2026-01-19 22:19:57,808 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8295546782:AAG2NTcrLOiECR9FV7gxGx28FheFNNkvnkU/getUpdates "HTTP/1.1 200 OK"
+2026-01-19 22:19:58,222 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8295546782:AAG2NTcrLOiECR9FV7gxGx28FheFNNkvnkU/answerCallbackQuery "HTTP/1.1 200 OK"
+2026-01-19 22:19:58,451 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8295546782:AAG2NTcrLOiECR9FV7gxGx28FheFNNkvnkU/sendMessage "HTTP/1.1 200 OK"
+2026-01-19 22:19:59,792 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8295546782:AAG2NTcrLOiECR9FV7gxGx28FheFNNkvnkU/getUpdates "HTTP/1.1 200 OK"
+2026-01-19 22:19:59,945 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8295546782:AAG2NTcrLOiECR9FV7gxGx28FheFNNkvnkU/answerCallbackQuery "HTTP/1.1 200 OK"
+2026-01-19 22:20:00,163 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8295546782:AAG2NTcrLOiECR9FV7gxGx28FheFNNkvnkU/sendMessage "HTTP/1.1 200 OK"
+2026-01-19 22:20:10,137 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8295546782:AAG2NTcrLOiECR9FV7gxGx28FheFNNkvnkU/getUpdates "HTTP/1.1 200 OK"
+2026-01-19 22:20:20,672 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8295546782:AAG2NTcrLOiECR9FV7gxGx28FheFNNkvnkU/getUpdates "HTTP/1.1 200 OK"
+2026-01-19 22:20:25,748 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8295546782:AAG2NTcrLOiECR9FV7gxGx28FheFNNkvnkU/getUpdates "HTTP/1.1 200 OK"
+2026-01-19 22:20:26,639 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8295546782:AAG2NTcrLOiECR9FV7gxGx28FheFNNkvnkU/answerCallbackQuery "HTTP/1.1 200 OK"
+2026-01-19 22:20:27,288 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8295546782:AAG2NTcrLOiECR9FV7gxGx28FheFNNkvnkU/sendMessage "HTTP/1.1 200 OK"
+2026-01-19 22:20:29,215 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8295546782:AAG2NTcrLOiECR9FV7gxGx28FheFNNkvnkU/getUpdates "HTTP/1.1 200 OK"
+2026-01-19 22:20:29,413 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8295546782:AAG2NTcrLOiECR9FV7gxGx28FheFNNkvnkU/answerCallbackQuery "HTTP/1.1 200 OK"
+2026-01-19 22:20:29,546 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8295546782:AAG2NTcrLOiECR9FV7gxGx28FheFNNkvnkU/sendMessage "HTTP/1.1 400 Bad Request"
+2026-01-19 22:20:29,548 - __main__ - ERROR - Ошибка: Button_data_invalid
+Traceback (most recent call last):
+  File "C:\Users\glebe\PycharmProjects\bot\.venv\Lib\site-packages\telegram\ext\_application.py", line 1315, in process_update
+    await coroutine
+  File "C:\Users\glebe\PycharmProjects\bot\.venv\Lib\site-packages\telegram\ext\_handlers\basehandler.py", line 159, in handle_update
+    return await self.callback(update, context)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\glebe\PycharmProjects\bot\bot.py", line 203, in button_callback
+    await quiz(update, context)
+  File "C:\Users\glebe\PycharmProjects\bot\bot.py", line 167, in quiz
+    await message.reply_text(
+    ...<2 lines>...
+    )
+  File "C:\Users\glebe\PycharmProjects\bot\.venv\Lib\site-packages\telegram\_message.py", line 2060, in reply_text
+    return await self.get_bot().send_message(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<21 lines>...
+    )
+    ^
+  File "C:\Users\glebe\PycharmProjects\bot\.venv\Lib\site-packages\telegram\ext\_extbot.py", line 3107, in send_message
+    return await super().send_message(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<23 lines>...
+    )
+    ^
+  File "C:\Users\glebe\PycharmProjects\bot\.venv\Lib\site-packages\telegram\_bot.py", line 1118, in send_message
+    return await self._send_message(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<21 lines>...
+    )
+    ^
+  File "C:\Users\glebe\PycharmProjects\bot\.venv\Lib\site-packages\telegram\ext\_extbot.py", line 634, in _send_message
+    result = await super()._send_message(
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<23 lines>...
+    )
+    ^
+  File "C:\Users\glebe\PycharmProjects\bot\.venv\Lib\site-packages\telegram\_bot.py", line 819, in _send_message
+    result = await self._post(
+             ^^^^^^^^^^^^^^^^^
+    ...<7 lines>...
+    )
+    ^
+  File "C:\Users\glebe\PycharmProjects\bot\.venv\Lib\site-packages\telegram\_bot.py", line 703, in _post
+    return await self._do_post(
+           ^^^^^^^^^^^^^^^^^^^^
+    ...<6 lines>...
+    )
+    ^
+  File "C:\Users\glebe\PycharmProjects\bot\.venv\Lib\site-packages\telegram\ext\_extbot.py", line 372, in _do_post
+    return await super()._do_post(
+           ^^^^^^^^^^^^^^^^^^^^^^^
+    ...<6 lines>...
+    )
+    ^
+  File "C:\Users\glebe\PycharmProjects\bot\.venv\Lib\site-packages\telegram\_bot.py", line 732, in _do_post
+    result = await request.post(
+             ^^^^^^^^^^^^^^^^^^^
+    ...<6 lines>...
+    )
+    ^
+  File "C:\Users\glebe\PycharmProjects\bot\.venv\Lib\site-packages\telegram\request\_baserequest.py", line 198, in post
+    result = await self._request_wrapper(
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<7 lines>...
+    )
+    ^
+  File "C:\Users\glebe\PycharmProjects\bot\.venv\Lib\site-packages\telegram\request\_baserequest.py", line 375, in _request_wrapper
+    raise exception
+telegram.error.BadRequest: Button_data_invalid
+2026-01-19 22:20:32,619 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8295546782:AAG2NTcrLOiECR9FV7gxGx28FheFNNkvnkU/getUpdates "HTTP/1.1 200 OK"
+2026-01-19 22:20:32,852 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8295546782:AAG2NTcrLOiECR9FV7gxGx28FheFNNkvnkU/answerCallbackQuery "HTTP/1.1 200 OK"
+2026-01-19 22:20:33,112 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8295546782:AAG2NTcrLOiECR9FV7gxGx28FheFNNkvnkU/sendMessage "HTTP/1.1 200 OK"
+2026-01-19 22:20:42,745 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8295546782:AAG2NTcrLOiECR9FV7gxGx28FheFNNkvnkU/getUpdates "HTTP/1.1 200 OK"
+2026-01-19 22:20:45,904 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8295546782:AAG2NTcrLOiECR9FV7gxGx28FheFNNkvnkU/getUpdates "HTTP/1.1 200 OK"
+2026-01-19 22:20:46,249 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8295546782:AAG2NTcrLOiECR9FV7gxGx28FheFNNkvnkU/answerCallbackQuery "HTTP/1.1 200 OK"
+2026-01-19 22:20:46,518 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8295546782:AAG2NTcrLOiECR9FV7gxGx28FheFNNkvnkU/sendMessage "HTTP/1.1 200 OK"
+2026-01-19 22:20:47,868 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8295546782:AAG2NTcrLOiECR9FV7gxGx28FheFNNkvnkU/getUpdates "HTTP/1.1 200 OK"
+2026-01-19 22:20:48,028 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8295546782:AAG2NTcrLOiECR9FV7gxGx28FheFNNkvnkU/answerCallbackQuery "HTTP/1.1 200 OK"
+2026-01-19 22:20:48,205 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8295546782:AAG2NTcrLOiECR9FV7gxGx28FheFNNkvnkU/sendMessage "HTTP/1.1 200 OK"
+2026-01-19 22:20:57,998 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8295546782:AAG2NTcrLOiECR9FV7gxGx28FheFNNkvnkU/getUpdates "HTTP/1.1 200 OK"
+2026-01-19 22:21:08,340 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8295546782:AAG2NTcrLOiECR9FV7gxGx28FheFNNkvnkU/getUpdates "HTTP/1.1 200 OK"
+2026-01-19 22:21:10,250 - __main__ - INFO - Получен сигнал 2, завершаем бота...
+2026-01-19 22:21:10,757 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8295546782:AAG2NTcrLOiECR9FV7gxGx28FheFNNkvnkU/getUpdates "HTTP/1.1 200 OK"
+2026-01-19 22:21:10,760 - telegram.ext.Application - INFO - Application is stopping. This might take a moment.
+2026-01-19 22:21:10,760 - telegram.ext.Application - INFO - Application.stop() complete
+2026-01-19 22:21:10,763 - __main__ - ERROR - Критическая ошибка: Cannot run the event loop while another loop is running
+Traceback (most recent call last):
+  File "C:\Users\glebe\PycharmProjects\bot\bot.py", line 269, in main
+    application.run_polling(
+    ~~~~~~~~~~~~~~~~~~~~~~~^
+        allowed_updates=Update.ALL_TYPES,
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+        drop_pending_updates=True,
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^
+        close_loop=False  # Важно для PythonAnywhere
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "C:\Users\glebe\PycharmProjects\bot\.venv\Lib\site-packages\telegram\ext\_application.py", line 839, in run_polling
+    return self.__run(
+           ~~~~~~~~~~^
+        updater_coroutine=self.updater.start_polling(
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<9 lines>...
+        close_loop=close_loop,
+        ^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "C:\Users\glebe\PycharmProjects\bot\.venv\Lib\site-packages\telegram\ext\_application.py", line 1062, in __run
+    loop.run_forever()
+    ~~~~~~~~~~~~~~~~^^
+  File "C:\Users\glebe\AppData\Local\Programs\Python\Python313\Lib\asyncio\base_events.py", line 683, in run_forever
+    self._run_once()
+    ~~~~~~~~~~~~~~^^
+  File "C:\Users\glebe\AppData\Local\Programs\Python\Python313\Lib\asyncio\base_events.py", line 2004, in _run_once
+    event_list = self._selector.select(timeout)
+  File "C:\Users\glebe\AppData\Local\Programs\Python\Python313\Lib\asyncio\windows_events.py", line 446, in select
+    self._poll(timeout)
+    ~~~~~~~~~~^^^^^^^^^
+  File "C:\Users\glebe\AppData\Local\Programs\Python\Python313\Lib\asyncio\windows_events.py", line 775, in _poll
+    status = _overlapped.GetQueuedCompletionStatus(self._iocp, ms)
+  File "C:\Users\glebe\PycharmProjects\bot\bot.py", line 235, in signal_handler
+    loop.run_until_complete(application.stop())
+    ~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\glebe\AppData\Local\Programs\Python\Python313\Lib\asyncio\base_events.py", line 701, in run_until_complete
+    self._check_running()
+    ~~~~~~~~~~~~~~~~~~~^^
+  File "C:\Users\glebe\AppData\Local\Programs\Python\Python313\Lib\asyncio\base_events.py", line 639, in _check_running
+    raise RuntimeError(
+        'Cannot run the event loop while another loop is running')
+RuntimeError: Cannot run the event loop while another loop is running
+2026-01-19 22:21:10,796 - __main__ - INFO - Бот завершил работу
+2026-01-19 22:21:13,299 - __main__ - INFO - Загружено цитат: 1544, уникальных имен: 728
+2026-01-19 22:21:13,299 - __main__ - WARNING - Используется токен по умолчанию!
+2026-01-19 22:21:14,695 - __main__ - INFO - Бот запускается...
+2026-01-19 22:21:15,158 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8295546782:AAG2NTcrLOiECR9FV7gxGx28FheFNNkvnkU/getMe "HTTP/1.1 200 OK"
+2026-01-19 22:21:15,339 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8295546782:AAG2NTcrLOiECR9FV7gxGx28FheFNNkvnkU/deleteWebhook "HTTP/1.1 200 OK"
+2026-01-19 22:21:15,348 - telegram.ext.Application - INFO - Application started
+2026-01-19 22:21:16,816 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8295546782:AAG2NTcrLOiECR9FV7gxGx28FheFNNkvnkU/getUpdates "HTTP/1.1 200 OK"
+2026-01-19 22:21:16,907 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8295546782:AAG2NTcrLOiECR9FV7gxGx28FheFNNkvnkU/answerCallbackQuery "HTTP/1.1 200 OK"
+2026-01-19 22:21:17,099 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8295546782:AAG2NTcrLOiECR9FV7gxGx28FheFNNkvnkU/sendMessage "HTTP/1.1 200 OK"
+2026-01-19 22:21:26,897 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8295546782:AAG2NTcrLOiECR9FV7gxGx28FheFNNkvnkU/getUpdates "HTTP/1.1 200 OK"
+2026-01-19 22:21:37,031 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8295546782:AAG2NTcrLOiECR9FV7gxGx28FheFNNkvnkU/getUpdates "HTTP/1.1 200 OK"
+2026-01-19 22:21:39,471 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8295546782:AAG2NTcrLOiECR9FV7gxGx28FheFNNkvnkU/getUpdates "HTTP/1.1 200 OK"
+2026-01-19 22:21:39,887 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8295546782:AAG2NTcrLOiECR9FV7gxGx28FheFNNkvnkU/answerCallbackQuery "HTTP/1.1 200 OK"
+2026-01-19 22:21:40,261 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8295546782:AAG2NTcrLOiECR9FV7gxGx28FheFNNkvnkU/sendMessage "HTTP/1.1 200 OK"
+2026-01-19 22:21:49,614 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8295546782:AAG2NTcrLOiECR9FV7gxGx28FheFNNkvnkU/getUpdates "HTTP/1.1 200 OK"
+2026-01-19 22:21:53,756 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8295546782:AAG2NTcrLOiECR9FV7gxGx28FheFNNkvnkU/getUpdates "HTTP/1.1 200 OK"
+2026-01-19 22:21:54,098 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8295546782:AAG2NTcrLOiECR9FV7gxGx28FheFNNkvnkU/answerCallbackQuery "HTTP/1.1 200 OK"
+2026-01-19 22:21:54,336 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8295546782:AAG2NTcrLOiECR9FV7gxGx28FheFNNkvnkU/sendMessage "HTTP/1.1 200 OK"
+2026-01-19 22:21:55,843 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8295546782:AAG2NTcrLOiECR9FV7gxGx28FheFNNkvnkU/getUpdates "HTTP/1.1 200 OK"
+2026-01-19 22:21:55,995 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8295546782:AAG2NTcrLOiECR9FV7gxGx28FheFNNkvnkU/answerCallbackQuery "HTTP/1.1 200 OK"
+2026-01-19 22:21:56,149 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8295546782:AAG2NTcrLOiECR9FV7gxGx28FheFNNkvnkU/sendMessage "HTTP/1.1 400 Bad Request"
+2026-01-19 22:21:56,153 - __main__ - ERROR - Ошибка: Button_data_invalid
+Traceback (most recent call last):
+  File "C:\Users\glebe\PycharmProjects\bot\.venv\Lib\site-packages\telegram\ext\_application.py", line 1315, in process_update
+    await coroutine
+  File "C:\Users\glebe\PycharmProjects\bot\.venv\Lib\site-packages\telegram\ext\_handlers\basehandler.py", line 159, in handle_update
+    return await self.callback(update, context)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\glebe\PycharmProjects\bot\bot.py", line 203, in button_callback
+    await quiz(update, context)
+  File "C:\Users\glebe\PycharmProjects\bot\bot.py", line 167, in quiz
+    await message.reply_text(
+    ...<2 lines>...
+    )
+  File "C:\Users\glebe\PycharmProjects\bot\.venv\Lib\site-packages\telegram\_message.py", line 2060, in reply_text
+    return await self.get_bot().send_message(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<21 lines>...
+    )
+    ^
+  File "C:\Users\glebe\PycharmProjects\bot\.venv\Lib\site-packages\telegram\ext\_extbot.py", line 3107, in send_message
+    return await super().send_message(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<23 lines>...
+    )
+    ^
+  File "C:\Users\glebe\PycharmProjects\bot\.venv\Lib\site-packages\telegram\_bot.py", line 1118, in send_message
+    return await self._send_message(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<21 lines>...
+    )
+    ^
+  File "C:\Users\glebe\PycharmProjects\bot\.venv\Lib\site-packages\telegram\ext\_extbot.py", line 634, in _send_message
+    result = await super()._send_message(
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<23 lines>...
+    )
+    ^
+  File "C:\Users\glebe\PycharmProjects\bot\.venv\Lib\site-packages\telegram\_bot.py", line 819, in _send_message
+    result = await self._post(
+             ^^^^^^^^^^^^^^^^^
+    ...<7 lines>...
+    )
+    ^
+  File "C:\Users\glebe\PycharmProjects\bot\.venv\Lib\site-packages\telegram\_bot.py", line 703, in _post
+    return await self._do_post(
+           ^^^^^^^^^^^^^^^^^^^^
+    ...<6 lines>...
+    )
+    ^
+  File "C:\Users\glebe\PycharmProjects\bot\.venv\Lib\site-packages\telegram\ext\_extbot.py", line 372, in _do_post
+    return await super()._do_post(
+           ^^^^^^^^^^^^^^^^^^^^^^^
+    ...<6 lines>...
+    )
+    ^
+  File "C:\Users\glebe\PycharmProjects\bot\.venv\Lib\site-packages\telegram\_bot.py", line 732, in _do_post
+    result = await request.post(
+             ^^^^^^^^^^^^^^^^^^^
+    ...<6 lines>...
+    )
+    ^
+  File "C:\Users\glebe\PycharmProjects\bot\.venv\Lib\site-packages\telegram\request\_baserequest.py", line 198, in post
+    result = await self._request_wrapper(
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<7 lines>...
+    )
+    ^
+  File "C:\Users\glebe\PycharmProjects\bot\.venv\Lib\site-packages\telegram\request\_baserequest.py", line 375, in _request_wrapper
+    raise exception
+telegram.error.BadRequest: Button_data_invalid
+2026-01-19 22:21:59,105 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8295546782:AAG2NTcrLOiECR9FV7gxGx28FheFNNkvnkU/getUpdates "HTTP/1.1 200 OK"
+2026-01-19 22:21:59,332 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8295546782:AAG2NTcrLOiECR9FV7gxGx28FheFNNkvnkU/answerCallbackQuery "HTTP/1.1 200 OK"
+2026-01-19 22:21:59,525 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8295546782:AAG2NTcrLOiECR9FV7gxGx28FheFNNkvnkU/sendMessage "HTTP/1.1 200 OK"
+2026-01-19 22:22:09,247 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8295546782:AAG2NTcrLOiECR9FV7gxGx28FheFNNkvnkU/getUpdates "HTTP/1.1 200 OK"
+2026-01-19 22:22:11,535 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8295546782:AAG2NTcrLOiECR9FV7gxGx28FheFNNkvnkU/getUpdates "HTTP/1.1 200 OK"
+2026-01-19 22:22:11,885 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8295546782:AAG2NTcrLOiECR9FV7gxGx28FheFNNkvnkU/answerCallbackQuery "HTTP/1.1 200 OK"
+2026-01-19 22:22:12,088 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8295546782:AAG2NTcrLOiECR9FV7gxGx28FheFNNkvnkU/sendMessage "HTTP/1.1 200 OK"
+2026-01-19 22:22:13,603 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8295546782:AAG2NTcrLOiECR9FV7gxGx28FheFNNkvnkU/getUpdates "HTTP/1.1 200 OK"
+2026-01-19 22:22:13,762 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8295546782:AAG2NTcrLOiECR9FV7gxGx28FheFNNkvnkU/answerCallbackQuery "HTTP/1.1 200 OK"
+2026-01-19 22:22:14,088 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8295546782:AAG2NTcrLOiECR9FV7gxGx28FheFNNkvnkU/sendMessage "HTTP/1.1 200 OK"
+2026-01-19 22:22:17,508 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8295546782:AAG2NTcrLOiECR9FV7gxGx28FheFNNkvnkU/getUpdates "HTTP/1.1 200 OK"
+2026-01-19 22:22:17,590 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8295546782:AAG2NTcrLOiECR9FV7gxGx28FheFNNkvnkU/answerCallbackQuery "HTTP/1.1 200 OK"
+2026-01-19 22:22:17,687 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8295546782:AAG2NTcrLOiECR9FV7gxGx28FheFNNkvnkU/sendMessage "HTTP/1.1 200 OK"
+2026-01-19 22:22:19,223 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8295546782:AAG2NTcrLOiECR9FV7gxGx28FheFNNkvnkU/getUpdates "HTTP/1.1 200 OK"
+2026-01-19 22:22:19,408 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8295546782:AAG2NTcrLOiECR9FV7gxGx28FheFNNkvnkU/answerCallbackQuery "HTTP/1.1 200 OK"
+2026-01-19 22:22:19,933 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8295546782:AAG2NTcrLOiECR9FV7gxGx28FheFNNkvnkU/sendMessage "HTTP/1.1 200 OK"
+2026-01-19 22:22:29,803 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8295546782:AAG2NTcrLOiECR9FV7gxGx28FheFNNkvnkU/getUpdates "HTTP/1.1 200 OK"
